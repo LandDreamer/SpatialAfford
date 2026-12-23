@@ -1,0 +1,8 @@
+# Optional official SAM3 / SAM3.1 dependencies.
+-r requirements.txt
+iopath==0.1.10
+ftfy==6.3.1
+regex==2025.8.29
+psutil==5.9.0
+decord==0.6.0
+

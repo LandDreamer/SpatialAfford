@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spatialafford"
+version = "0.1.0"
+description = "Spatial affordance grounding with object tracks, contextual verification and hierarchical localization"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6", "numpy>=1.26"]
+
+[project.scripts]
+spatialafford = "spatialafford.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["spatialafford*", "evaluation*"]
+
+[tool.setuptools.package-data]
+"*" = ["*.py"]
+

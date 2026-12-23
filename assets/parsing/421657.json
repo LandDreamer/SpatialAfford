@@ -1,0 +1,338 @@
+[
+  {
+    "scene_id": "421657",
+    "desc_id": "6acfa99e-8342-423e-b6ab-5a1efed4c479",
+    "description": "Close the bedroom door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421657",
+    "desc_id": "a831b29a-022c-435a-bfee-c058e76f83be",
+    "description": "Open the bottom drawer of the blue nightstand to the right of the bed",
+    "objects": [
+      "bed",
+      "nightstand"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [
+      "bed"
+    ],
+    "relations": [
+      {
+        "subject": "nightstand",
+        "relation": "right_of",
+        "objects": [
+          "bed"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421657",
+    "desc_id": "035527b5-96fc-49c8-b63c-84cd922d499a",
+    "description": "Open the bottom drawer of the nightstand next to the closet",
+    "objects": [
+      "nightstand"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421657",
+    "desc_id": "c7a8a7a5-8db1-4027-b6e1-77f037ec64ad",
+    "description": "Open the left door of the wooden closet",
+    "objects": [
+      "wardrobe",
+      "wardrobe door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "wardrobe door"
+    ],
+    "locator_object": [
+      "wardrobe"
+    ],
+    "relations": [
+      {
+        "subject": "wardrobe door",
+        "relation": "on",
+        "objects": [
+          "wardrobe"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "wardrobe door",
+      "relation": "on"
+    },
+    "on_object": [
+      "wardrobe door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421657",
+    "desc_id": "a96dd129-07ed-4003-94dc-fb061b6e0b1a",
+    "description": "Open the right door of the wooden closet",
+    "objects": [
+      "wardrobe",
+      "wardrobe door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "wardrobe door"
+    ],
+    "locator_object": [
+      "wardrobe"
+    ],
+    "relations": [
+      {
+        "subject": "wardrobe door",
+        "relation": "in_front_of",
+        "objects": [
+          "wardrobe"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "wardrobe door",
+      "relation": "on"
+    },
+    "on_object": [
+      "wardrobe door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421657",
+    "desc_id": "50a1bfc1-2f01-461b-83a0-50701a846a00",
+    "description": "Open the top drawer of the blue nightstand to the right of the bed",
+    "objects": [
+      "bed",
+      "nightstand"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [
+      "bed"
+    ],
+    "relations": [
+      {
+        "subject": "nightstand",
+        "relation": "right_of",
+        "objects": [
+          "bed"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421657",
+    "desc_id": "80f7ad39-eecf-4e3c-8282-236375e31a3c",
+    "description": "Open the top drawer of the nightstand next to the closet",
+    "objects": [
+      "nightstand"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421657",
+    "desc_id": "8cb471c9-04c6-4e2f-8c1a-3a70f060ae6f",
+    "description": "Plug the device in the socket next to the door",
+    "objects": [
+      "power outlet",
+      "door"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [
+      "door"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "next_to",
+        "objects": [
+          "door"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "on"
+    },
+    "on_object": [
+      "power outlet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421657",
+    "desc_id": "2a801632-6429-4f99-9366-b052b3d2450e",
+    "description": "Turn on the ceiling light",
+    "objects": [
+      "ceiling light",
+      "light switch"
+    ],
+    "affordances": [
+      "switch",
+      "button",
+      "remote control"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [
+      "ceiling light"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421657",
+    "desc_id": "e70977fa-9667-4c50-9916-ab63fa662f18",
+    "description": "Turn on the table lamp on the nightstand next to the closet",
+    "objects": [
+      "table lamp",
+      "nightstand"
+    ],
+    "affordances": [
+      "switch",
+      "button",
+      "remote control"
+    ],
+    "main_object": [
+      "table lamp"
+    ],
+    "locator_object": [
+      "nightstand"
+    ],
+    "relations": [
+      {
+        "subject": "table lamp",
+        "relation": "on",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "table lamp",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "table lamp"
+    ],
+    "used_global_vocab": false
+  }
+]

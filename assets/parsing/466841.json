@@ -1,0 +1,692 @@
+[
+  {
+    "scene_id": "466841",
+    "desc_id": "33da2bf5-55ab-4e40-8d67-beb39b247616",
+    "description": "Close the door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "e4e85812-9e7c-49e7-b37c-ae21324816bc",
+    "description": "Open the bottom drawer of the cabinet with the bird cage and the toys on top",
+    "objects": [
+      "cabinet",
+      "bird cage",
+      "toy"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "bird cage",
+      "toy"
+    ],
+    "relations": [
+      {
+        "subject": "bird cage",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "toy",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "4dd5f1bc-7047-4550-a42a-92be67e26109",
+    "description": "Open the bottom drawer of the cabinet with the printer on top",
+    "objects": [
+      "cabinet",
+      "printer"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "printer"
+    ],
+    "relations": [
+      {
+        "subject": "printer",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "4b4dc62f-ae03-4f97-b686-b48a17685478",
+    "description": "Open the cabinet door behind the bird cage located next to the bed",
+    "objects": [
+      "cabinet",
+      "bird cage",
+      "bed"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "bird cage",
+      "bed"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "behind",
+        "objects": [
+          "bird cage"
+        ]
+      },
+      {
+        "subject": "bird cage",
+        "relation": "next_to",
+        "objects": [
+          "bed"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "1423ac46-b316-4ac1-b469-e272995075f9",
+    "description": "Open the fifth drawer of the cabinet with the bird cage and the toys on top",
+    "objects": [
+      "cabinet",
+      "bird cage",
+      "toy"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "bird cage",
+      "toy"
+    ],
+    "relations": [
+      {
+        "subject": "bird cage",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "toy",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "6464e5c8-a8d9-4b6a-a795-413276690ddf",
+    "description": "Open the fourth drawer of the cabinet with the bird cage and the toys on top",
+    "objects": [
+      "cabinet",
+      "bird cage",
+      "toy"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "bird cage",
+      "toy"
+    ],
+    "relations": [
+      {
+        "subject": "bird cage",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "toy",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "a2dd9263-a560-4dcd-ab71-98558b2138eb",
+    "description": "Open the left cabinet door with the bird cage and the toys on top",
+    "objects": [
+      "cabinet",
+      "bird cage",
+      "toy"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "bird cage",
+      "toy"
+    ],
+    "relations": [
+      {
+        "subject": "bird cage",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "toy",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "5d7d51da-6b9e-47b0-a7ec-8d060d4f386a",
+    "description": "Open the left window behind the potted plant",
+    "objects": [
+      "window",
+      "potted plant"
+    ],
+    "affordances": [
+      "handle",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "potted plant"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "behind",
+        "objects": [
+          "potted plant"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "d38c204c-a080-4bcd-adbf-597de990d63e",
+    "description": "Open the middle drawer of the cabinet with the printer on top",
+    "objects": [
+      "cabinet",
+      "printer"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "printer"
+    ],
+    "relations": [
+      {
+        "subject": "printer",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "ccfd1713-8bd7-44c0-afb6-454c11141b90",
+    "description": "Open the middle window behind the potted plant",
+    "objects": [
+      "window",
+      "potted plant"
+    ],
+    "affordances": [
+      "handle",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "potted plant"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "behind",
+        "objects": [
+          "potted plant"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "8d150c4e-c3af-4174-80b0-4f63dfb89c70",
+    "description": "Open the second drawer of the cabinet with the bird cage and the toys on top",
+    "objects": [
+      "cabinet",
+      "bird cage"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "bird cage"
+    ],
+    "relations": [
+      {
+        "subject": "bird cage",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "a227ff2b-a5e3-4950-92e3-d59d5cba7e6c",
+    "description": "Open the small white storage box on the desk",
+    "objects": [
+      "storage box",
+      "desk"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "storage box"
+    ],
+    "locator_object": [
+      "desk"
+    ],
+    "relations": [
+      {
+        "subject": "storage box",
+        "relation": "on",
+        "objects": [
+          "desk"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "storage box",
+      "relation": "on"
+    },
+    "on_object": [
+      "storage box"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "64926c6c-703f-442f-9daf-df20db80fd07",
+    "description": "Open the third drawer of the cabinet with the bird cage and the toys on top",
+    "objects": [
+      "cabinet",
+      "bird cage",
+      "toy"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "bird cage",
+      "toy"
+    ],
+    "relations": [
+      {
+        "subject": "bird cage",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "toy",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "a692a916-1c7a-4dc7-bffc-45a158025f46",
+    "description": "Open the top drawer of the cabinet with the printer on top",
+    "objects": [
+      "cabinet",
+      "cabinet",
+      "printer"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "printer"
+    ],
+    "relations": [
+      {
+        "subject": "printer",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "1c91d029-1584-4d75-87c5-8eb13a50a488",
+    "description": "Open the top right drawer of the cabinet with the bird cage and the toys on top",
+    "objects": [
+      "cabinet",
+      "bird cage",
+      "toy"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "bird cage",
+      "toy"
+    ],
+    "relations": [
+      {
+        "subject": "bird cage",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "toy",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "01e9957b-df01-4fc7-83b4-bd5f05537f1e",
+    "description": "Open the window door that leads to the balcony",
+    "objects": [
+      "window",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "window"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "on",
+        "objects": [
+          "door"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466841",
+    "desc_id": "254df729-6b09-4d9e-81be-63dc979f37ed",
+    "description": "Turn on the ceiling light",
+    "objects": [
+      "light switch"
+    ],
+    "affordances": [
+      "switch"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  }
+]

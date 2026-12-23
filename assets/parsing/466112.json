@@ -1,0 +1,228 @@
+[
+  {
+    "scene_id": "466112",
+    "desc_id": "3a555ecb-544d-483b-b663-1f42652aca1c",
+    "description": "Close the bathroom door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466112",
+    "desc_id": "71bccc1b-b8e3-42e1-a44e-02016a38499f",
+    "description": "Control the heat output of the bathroom radiator",
+    "objects": [
+      "radiator"
+    ],
+    "affordances": [
+      "knob",
+      "switch",
+      "lever"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466112",
+    "desc_id": "a33e9853-9776-4ebf-bcba-9a8abf63e25f",
+    "description": "Open the door to the left of the bathtub",
+    "objects": [
+      "door",
+      "bathtub"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "bathtub"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "left_of",
+        "objects": [
+          "bathtub"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466112",
+    "desc_id": "937eede7-3da9-4a4c-b302-e451e4635ca0",
+    "description": "Open the left window part",
+    "objects": [
+      "window",
+      "window handle"
+    ],
+    "affordances": [
+      "window handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [
+      {
+        "subject": "window handle",
+        "relation": "on",
+        "objects": [
+          "window"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466112",
+    "desc_id": "efca65bc-3ef2-4959-a883-2706ed6e1b6e",
+    "description": "Open the right window part",
+    "objects": [
+      "window",
+      "window handle"
+    ],
+    "affordances": [
+      "window handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [
+      {
+        "subject": "window handle",
+        "relation": "on",
+        "objects": [
+          "window"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466112",
+    "desc_id": "d3e3692b-7fa9-4328-9c55-80280d4f0cd1",
+    "description": "Turn on the faucet",
+    "objects": [
+      "faucet"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "lever"
+    ],
+    "main_object": [
+      "faucet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "faucet",
+      "relation": "on"
+    },
+    "on_object": [
+      "faucet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466112",
+    "desc_id": "08d2504b-81d9-46ba-a88b-a1a34f4265e8",
+    "description": "Turn on the tap in the bathtub",
+    "objects": [
+      "bathtub",
+      "faucet"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "lever"
+    ],
+    "main_object": [
+      "faucet"
+    ],
+    "locator_object": [
+      "bathtub"
+    ],
+    "relations": [
+      {
+        "subject": "faucet",
+        "relation": "on",
+        "objects": [
+          "bathtub"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "faucet",
+      "relation": "on"
+    },
+    "on_object": [
+      "faucet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  }
+]

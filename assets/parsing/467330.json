@@ -1,0 +1,135 @@
+[
+  {
+    "scene_id": "467330",
+    "desc_id": "b310c4c3-21f6-4b85-86f4-7f3f63a2abc3",
+    "description": "Close the door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467330",
+    "desc_id": "d93e7d3e-6127-45de-903f-08e218d85d58",
+    "description": "Control the temperature using the radiator dial under the gnomes",
+    "objects": [
+      "radiator",
+      "gnome"
+    ],
+    "affordances": [
+      "dial"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [
+      "gnome"
+    ],
+    "relations": [
+      {
+        "subject": "radiator",
+        "relation": "under",
+        "objects": [
+          "gnome"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467330",
+    "desc_id": "fea1c7a5-d283-43d3-b674-dd32ed116dc6",
+    "description": "Turn on the TV using the remote on the blue couch",
+    "objects": [
+      "television",
+      "remote control",
+      "couch"
+    ],
+    "affordances": [
+      "remote control",
+      "button"
+    ],
+    "main_object": [
+      "television",
+      "remote control"
+    ],
+    "locator_object": [
+      "couch"
+    ],
+    "relations": [
+      {
+        "subject": "remote control",
+        "relation": "on",
+        "objects": [
+          "couch"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "television",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "television"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467330",
+    "desc_id": "df50c3bf-0b47-412b-ad15-86aad233e068",
+    "description": "Turn on the ceiling light",
+    "objects": [
+      "ceiling light",
+      "light switch"
+    ],
+    "affordances": [
+      "switch",
+      "button",
+      "remote control"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [
+      "ceiling light"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  }
+]

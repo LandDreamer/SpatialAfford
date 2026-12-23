@@ -1,0 +1,272 @@
+[
+  {
+    "scene_id": "423070",
+    "desc_id": "bd995390-5829-48c1-8094-6a1bca77ddd4",
+    "description": "Close the bathroom door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423070",
+    "desc_id": "d23fef35-ac50-4c43-a0eb-bcfa28d1a3a5",
+    "description": "Close the door located directly next to the vacuum cleaner",
+    "objects": [
+      "door",
+      "vacuum cleaner"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "vacuum cleaner"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "next_to",
+        "objects": [
+          "vacuum cleaner"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423070",
+    "desc_id": "b7c287ec-310b-40de-95c7-755269528810",
+    "description": "Close the window next to the toilet",
+    "objects": [
+      "window",
+      "toilet"
+    ],
+    "affordances": [
+      "handle",
+      "latch"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "toilet"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "next_to",
+        "objects": [
+          "toilet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423070",
+    "desc_id": "5e1f672d-aad9-45cc-97d9-a2cedeffc89d",
+    "description": "Control the water flow in the bathtub using the drain control dial",
+    "objects": [
+      "bathtub"
+    ],
+    "affordances": [
+      "dial",
+      "drain control dial"
+    ],
+    "main_object": [
+      "bathtub"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "bathtub",
+      "relation": "on"
+    },
+    "on_object": [
+      "bathtub"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423070",
+    "desc_id": "79e41073-7773-4d4a-a692-4ad05c067f4d",
+    "description": "Flush the toilet",
+    "objects": [
+      "toilet"
+    ],
+    "affordances": [
+      "flush handle",
+      "lever",
+      "button"
+    ],
+    "main_object": [
+      "toilet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "toilet",
+      "relation": "on"
+    },
+    "on_object": [
+      "toilet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423070",
+    "desc_id": "bce7b848-df31-4026-90af-62392409d611",
+    "description": "Open the door behind the pet transport box",
+    "objects": [
+      "door",
+      "box"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "box"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "behind",
+        "objects": [
+          "box"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423070",
+    "desc_id": "da579ed9-4a66-440e-9fb0-1557285f4c55",
+    "description": "Open the right door of the wood and glass display cabinet next to the pet transport box",
+    "objects": [
+      "cabinet",
+      "glass",
+      "box"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "box"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "next_to",
+        "objects": [
+          "box"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423070",
+    "desc_id": "9f8f20d6-152a-4374-a21f-95819edffd65",
+    "description": "Open the trash bin below the sink",
+    "objects": [
+      "trash can",
+      "sink"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "trash can"
+    ],
+    "locator_object": [
+      "sink"
+    ],
+    "relations": [
+      {
+        "subject": "trash can",
+        "relation": "below",
+        "objects": [
+          "sink"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "trash can",
+      "relation": "on"
+    },
+    "on_object": [
+      "trash can"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  }
+]

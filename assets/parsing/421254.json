@@ -1,0 +1,831 @@
+[
+  {
+    "scene_id": "421254",
+    "desc_id": "6afc3b66-ea3e-4b8e-b630-ca6174da502a",
+    "description": "Close the bedroom door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "af0b7790-028c-4eed-945b-d90386d4f16b",
+    "description": "Open the bottom drawer of the cabinet located to the left of the TV",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "left_of",
+        "objects": [
+          "tv"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "f4312213-435a-4975-a503-94c667cf964f",
+    "description": "Open the bottom drawer of the cabinet with the TV on top",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "tv",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "55b56254-acf7-47f9-80f4-368e10816622",
+    "description": "Open the bottom drawer of the nightstand with the red table lamp on top",
+    "objects": [
+      "nightstand",
+      "table lamp"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [
+      "table lamp"
+    ],
+    "relations": [
+      {
+        "subject": "table lamp",
+        "relation": "on_top_of",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "a1574eea-bccd-42dd-b97c-88767f7f3f84",
+    "description": "Open the fifth drawer of the cabinet located to the left of the TV",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "left_of",
+        "objects": [
+          "tv"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "b0527669-4ade-4c0c-aebe-67da23c4b714",
+    "description": "Open the first drawer of the nightstand with the red table lamp on top",
+    "objects": [
+      "nightstand",
+      "table lamp"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [
+      "table lamp"
+    ],
+    "relations": [
+      {
+        "subject": "table lamp",
+        "relation": "on_top_of",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "809a07a1-1d92-4d5a-b433-ce40eb5ccab3",
+    "description": "Open the fourth drawer of the cabinet located to the left of the TV",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "left_of",
+        "objects": [
+          "tv"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "0b20f828-1600-48ad-b40e-adf7d782b1c7",
+    "description": "Open the left window behind the shutters",
+    "objects": [
+      "window"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch",
+      "lever"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "4668a5f5-0555-48c1-82c2-3ba60bbd4645",
+    "description": "Open the right window behind the shutters",
+    "objects": [
+      "window"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "b35175d1-bb82-4b07-9dd3-ff339af60889",
+    "description": "Open the second drawer of the cabinet located to the left of the TV",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "left_of",
+        "objects": [
+          "tv"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "ae0b0b18-2509-427c-8382-9350d1e397f0",
+    "description": "Open the second drawer of the cabinet with the TV on top",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "tv",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "f35fb167-177e-41a0-9062-94d30038733e",
+    "description": "Open the second drawer of the nightstand with the red table lamp on top",
+    "objects": [
+      "nightstand",
+      "table lamp"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [
+      "table lamp"
+    ],
+    "relations": [
+      {
+        "subject": "table lamp",
+        "relation": "on_top_of",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "9773cbd7-2716-487a-bb91-dfb1d6c25310",
+    "description": "Open the third drawer of the cabinet located to the left of the TV",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "left_of",
+        "objects": [
+          "tv"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "bd171354-8f8a-4901-9ef4-22f0690449a0",
+    "description": "Open the third drawer of the cabinet with the TV on top",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "tv",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "471d04be-374d-46bf-b0e5-6c391f027ab9",
+    "description": "Open the top left drawer of the cabinet located to the left of the TV",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "left_of",
+        "objects": [
+          "tv"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "52d91158-521e-4502-b7aa-f1d2936e266c",
+    "description": "Open the top left drawer of the cabinet with the TV on top",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "tv",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "feb3f2a3-ce6e-414c-9fd2-beca42892785",
+    "description": "Open the top right drawer of the cabinet located to the left of the TV",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "left_of",
+        "objects": [
+          "tv"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "71e753ae-6ff4-478f-bbce-f528e8a6635d",
+    "description": "Open the top right drawer of the cabinet with the TV on top",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "tv",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "c9cde8d0-3967-46d7-b839-dc2f5d0f8f35",
+    "description": "Turn on the TV using the left remote on the nightstand",
+    "objects": [
+      "tv",
+      "remote control",
+      "nightstand"
+    ],
+    "affordances": [
+      "remote control",
+      "button",
+      "power button"
+    ],
+    "main_object": [
+      "remote control"
+    ],
+    "locator_object": [
+      "nightstand"
+    ],
+    "relations": [
+      {
+        "subject": "remote control",
+        "relation": "on",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "remote control",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "remote control"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "ae4aa9fa-d997-4d4d-ae23-69d756e39c90",
+    "description": "Turn on the TV using the right remote on the nightstand",
+    "objects": [
+      "tv",
+      "remote control",
+      "nightstand"
+    ],
+    "affordances": [
+      "remote control",
+      "button",
+      "power button"
+    ],
+    "main_object": [
+      "remote control"
+    ],
+    "locator_object": [
+      "tv",
+      "nightstand"
+    ],
+    "relations": [
+      {
+        "subject": "remote control",
+        "relation": "right_of",
+        "objects": [
+          "tv"
+        ]
+      },
+      {
+        "subject": "remote control",
+        "relation": "on",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "remote control",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "remote control"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "e6193419-55a4-4a77-ba1e-a062be9a9b1e",
+    "description": "Turn on the ceiling light using the switch next to the TV",
+    "objects": [
+      "ceiling light",
+      "light switch",
+      "tv"
+    ],
+    "affordances": [
+      "switch"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [
+      "tv",
+      "ceiling light"
+    ],
+    "relations": [
+      {
+        "subject": "light switch",
+        "relation": "next_to",
+        "objects": [
+          "tv"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "f57e5506-cc6a-4407-ba8e-18991876a9e5",
+    "description": "Turn on the red table lamp next to the bed",
+    "objects": [
+      "table lamp",
+      "bed"
+    ],
+    "affordances": [
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "table lamp"
+    ],
+    "locator_object": [
+      "bed"
+    ],
+    "relations": [
+      {
+        "subject": "table lamp",
+        "relation": "next_to",
+        "objects": [
+          "bed"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "table lamp",
+      "relation": "on"
+    },
+    "on_object": [
+      "table lamp"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421254",
+    "desc_id": "609f3c02-2a0f-4d49-b228-65a2abecc82f",
+    "description": "Unplug the TV from the power supply",
+    "objects": [
+      "tv"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "tv"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "tv",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "tv"
+    ],
+    "used_global_vocab": false
+  }
+]

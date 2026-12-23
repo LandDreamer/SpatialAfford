@@ -1,0 +1,388 @@
+[
+  {
+    "scene_id": "434897",
+    "desc_id": "11427387-abe5-443f-9987-abfaa197a22a",
+    "description": "Adjust the room's temperature using the dial next to the door",
+    "objects": [
+      "thermostat",
+      "door"
+    ],
+    "affordances": [
+      "dial",
+      "knob"
+    ],
+    "main_object": [
+      "thermostat"
+    ],
+    "locator_object": [
+      "door"
+    ],
+    "relations": [
+      {
+        "subject": "thermostat",
+        "relation": "next_to",
+        "objects": [
+          "door"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "thermostat",
+      "relation": "on"
+    },
+    "on_object": [
+      "thermostat"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "434897",
+    "desc_id": "5c0ee8c5-69f1-4608-9b2a-319682ae5e8e",
+    "description": "Close the bedroom door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "434897",
+    "desc_id": "31d68932-ba1c-4d58-b08d-40711c4190fa",
+    "description": "Open the bottom drawer of the wooden closet",
+    "objects": [
+      "wardrobe"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "wardrobe"
+    ],
+    "locator_object": [
+      "wardrobe"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "wardrobe",
+      "relation": "on"
+    },
+    "on_object": [
+      "wardrobe"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "434897",
+    "desc_id": "a38225ed-ccce-43c7-8bb4-177729277fba",
+    "description": "Open the left door of the wooden closet",
+    "objects": [
+      "door",
+      "wardrobe"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "wardrobe"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "wardrobe"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "434897",
+    "desc_id": "009cc1a0-efc0-44a1-8808-6429e11fc5c1",
+    "description": "Open the right door of the wooden closet",
+    "objects": [
+      "wardrobe",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "wardrobe"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "wardrobe"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "434897",
+    "desc_id": "e9b99bb3-24db-4af5-a663-66c5dd4fa7ce",
+    "description": "Open the second drawer of the wooden closet",
+    "objects": [
+      "wardrobe"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "wardrobe"
+    ],
+    "locator_object": [
+      "wardrobe"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "wardrobe",
+      "relation": "on"
+    },
+    "on_object": [
+      "wardrobe"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "434897",
+    "desc_id": "5e656d6b-2a98-41f9-a2c7-2098201b2d43",
+    "description": "Open the top left drawer of the wooden closet",
+    "objects": [
+      "wardrobe"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "wardrobe"
+    ],
+    "locator_object": [
+      "wardrobe"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "wardrobe",
+      "relation": "on"
+    },
+    "on_object": [
+      "wardrobe"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "434897",
+    "desc_id": "d8d6f046-3e02-40a6-aa9e-0aaa2b53c23c",
+    "description": "Open the top right drawer of the wooden closet",
+    "objects": [
+      "wardrobe"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "wardrobe"
+    ],
+    "locator_object": [
+      "wardrobe"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "wardrobe",
+      "relation": "on"
+    },
+    "on_object": [
+      "wardrobe"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "434897",
+    "desc_id": "3f2efafa-9310-4b2b-b38a-45de6d80139c",
+    "description": "Open the window to the left of the mirror",
+    "objects": [
+      "window",
+      "mirror"
+    ],
+    "affordances": [
+      "handle",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "mirror"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "left_of",
+        "objects": [
+          "mirror"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "434897",
+    "desc_id": "f24635bf-1c1d-48cb-a5a7-6e3a9008d6f3",
+    "description": "Plug the device in the one of the sockets next to the mirror",
+    "objects": [
+      "mirror",
+      "power outlet"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [
+      "mirror"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "next_to",
+        "objects": [
+          "mirror"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "power outlet"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "434897",
+    "desc_id": "b596c932-bd3d-4bfd-a562-3f3efabfe6ae",
+    "description": "Plug the device in the one of the sockets next to the wooden closet",
+    "objects": [
+      "power outlet",
+      "wardrobe"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [
+      "wardrobe"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "next_to",
+        "objects": [
+          "wardrobe"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "on"
+    },
+    "on_object": [
+      "power outlet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "434897",
+    "desc_id": "c6516dc2-acfd-49fc-bc46-6804d604ea63",
+    "description": "Turn on the ceiling light",
+    "objects": [
+      "light switch"
+    ],
+    "affordances": [
+      "switch"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  }
+]

@@ -1,0 +1,291 @@
+[
+  {
+    "scene_id": "422356",
+    "desc_id": "4419d09a-0b92-4984-b357-e4cbed6e1a92",
+    "description": "Close the door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422356",
+    "desc_id": "9a7f568f-49c5-41d1-83b6-01c52241891b",
+    "description": "Increase the room's temperature using the radiator thermostat",
+    "objects": [
+      "radiator"
+    ],
+    "affordances": [
+      "thermostat"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422356",
+    "desc_id": "a54ff5a7-988c-421b-ba21-cf8e1c69b391",
+    "description": "Lower the room's temperature using the radiator thermostat",
+    "objects": [
+      "radiator"
+    ],
+    "affordances": [
+      "thermostat",
+      "knob",
+      "button"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422356",
+    "desc_id": "1a34c850-6617-4a38-b80a-c781094205eb",
+    "description": "Open the left drawer of the center table",
+    "objects": [
+      "table"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "table"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "table",
+      "relation": "on"
+    },
+    "on_object": [
+      "table"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422356",
+    "desc_id": "e41bf377-816c-4bb5-8071-174623d59448",
+    "description": "Open the right drawer of the center table",
+    "objects": [
+      "table"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "table"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "table",
+      "relation": "on"
+    },
+    "on_object": [
+      "table"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422356",
+    "desc_id": "0169fc47-a549-4cfb-9044-35bfaab2dc07",
+    "description": "Open the window",
+    "objects": [
+      "window"
+    ],
+    "affordances": [
+      "handle",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422356",
+    "desc_id": "bd016cae-2e4c-4835-99ee-c2ca7594cb92",
+    "description": "Turn on the TV using the remote control on the table",
+    "objects": [
+      "tv",
+      "remote control",
+      "table"
+    ],
+    "affordances": [
+      "remote control",
+      "button",
+      "power button"
+    ],
+    "main_object": [
+      "remote control"
+    ],
+    "locator_object": [
+      "table",
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "remote control",
+        "relation": "on",
+        "objects": [
+          "table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "remote control",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "remote control"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422356",
+    "desc_id": "44cd3225-afcd-42dc-8631-dcd8c6fbded7",
+    "description": "Turn on the ceiling light",
+    "objects": [
+      "ceiling light",
+      "light switch"
+    ],
+    "affordances": [
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422356",
+    "desc_id": "b31cde15-2683-41ab-8cb0-adea078cb888",
+    "description": "Turn on the fan",
+    "objects": [
+      "fan"
+    ],
+    "affordances": [
+      "switch",
+      "button",
+      "remote control"
+    ],
+    "main_object": [
+      "fan"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "fan",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "fan"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422356",
+    "desc_id": "7aed0171-8c64-4b86-8e7c-76b2a3ed84c4",
+    "description": "Type using the keyboard on the desk",
+    "objects": [
+      "keyboard",
+      "desk"
+    ],
+    "affordances": [
+      "button"
+    ],
+    "main_object": [
+      "keyboard"
+    ],
+    "locator_object": [
+      "desk"
+    ],
+    "relations": [
+      {
+        "subject": "keyboard",
+        "relation": "on",
+        "objects": [
+          "desk"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "keyboard",
+      "relation": "on"
+    },
+    "on_object": [
+      "keyboard"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  }
+]

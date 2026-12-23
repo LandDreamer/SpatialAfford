@@ -1,0 +1,642 @@
+[
+  {
+    "scene_id": "438775",
+    "desc_id": "67506381-4991-4aec-a195-1c48c775f0fc",
+    "description": "Close the left glass door under the TV screen",
+    "objects": [
+      "glass door",
+      "television"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch",
+      "knob"
+    ],
+    "main_object": [
+      "glass door"
+    ],
+    "locator_object": [
+      "television"
+    ],
+    "relations": [
+      {
+        "subject": "glass door",
+        "relation": "under",
+        "objects": [
+          "television"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "glass door",
+      "relation": "on"
+    },
+    "on_object": [
+      "glass door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "333a0512-4fe3-4907-82ab-7a6bf4152035",
+    "description": "Control the room's temperature using the radiator dial next to the potted plant",
+    "objects": [
+      "radiator",
+      "potted plant"
+    ],
+    "affordances": [
+      "dial"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [
+      "potted plant"
+    ],
+    "relations": [
+      {
+        "subject": "radiator",
+        "relation": "next_to",
+        "objects": [
+          "potted plant"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "1ce048ec-3d03-4fa6-ba71-8f6e6aa9639d",
+    "description": "Dial a number using the telephone next to the table lamp",
+    "objects": [
+      "telephone",
+      "table lamp"
+    ],
+    "affordances": [
+      "button"
+    ],
+    "main_object": [
+      "telephone"
+    ],
+    "locator_object": [
+      "table lamp"
+    ],
+    "relations": [
+      {
+        "subject": "telephone",
+        "relation": "next_to",
+        "objects": [
+          "table lamp"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "telephone",
+      "relation": "on"
+    },
+    "on_object": [
+      "telephone"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "f4c143ab-787d-4793-ad1d-b4d4f524eda4",
+    "description": "Lock the glass door that leads to the kitchen",
+    "objects": [
+      "glass door"
+    ],
+    "affordances": [
+      "latch",
+      "lock"
+    ],
+    "main_object": [
+      "glass door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "glass door",
+      "relation": "on"
+    },
+    "on_object": [
+      "glass door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "f16e4f87-ac59-4dd6-ba36-b09ec7f3b570",
+    "description": "Lock the white door next to the radiator",
+    "objects": [
+      "door",
+      "radiator"
+    ],
+    "affordances": [
+      "lock",
+      "doorknob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "radiator"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "next_to",
+        "objects": [
+          "radiator"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "6b24fa0c-fec1-4716-9219-d35d230cf2f9",
+    "description": "Open the bottom drawer of the cabinet located on the left side of the couch",
+    "objects": [
+      "cabinet",
+      "sofa"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "sofa"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "left_of",
+        "objects": [
+          "sofa"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "71d4f099-ec8f-49ab-8f29-94f98366a493",
+    "description": "Open the drawer of the wooden table with the picture frame and lamp on top",
+    "objects": [
+      "wooden table",
+      "picture frame",
+      "lamp"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "wooden table"
+    ],
+    "locator_object": [
+      "picture frame",
+      "lamp"
+    ],
+    "relations": [
+      {
+        "subject": "picture frame",
+        "relation": "on_top_of",
+        "objects": [
+          "wooden table"
+        ]
+      },
+      {
+        "subject": "lamp",
+        "relation": "on_top_of",
+        "objects": [
+          "wooden table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "wooden table",
+      "relation": "on"
+    },
+    "on_object": [
+      "wooden table"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "f5c1f30c-ba80-430b-a53f-27dcfbee6bf0",
+    "description": "Open the left window door behind the leather ottoman",
+    "objects": [
+      "ottoman",
+      "window",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "window",
+      "ottoman"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "behind",
+        "objects": [
+          "ottoman"
+        ]
+      },
+      {
+        "subject": "door",
+        "relation": "left_of",
+        "objects": [
+          "window"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "e514e1d8-8d0e-481e-998d-20f4f2e5cfdb",
+    "description": "Open the middle drawer of the cabinet located on the left side of the couch",
+    "objects": [
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "c29fac55-7a5b-4fd5-9f27-ce6f18176673",
+    "description": "Open the right glass door under the TV screen",
+    "objects": [
+      "glass door",
+      "television"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "glass door"
+    ],
+    "locator_object": [
+      "television"
+    ],
+    "relations": [
+      {
+        "subject": "glass door",
+        "relation": "under",
+        "objects": [
+          "television"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "glass door",
+      "relation": "on"
+    },
+    "on_object": [
+      "glass door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "adbe1fcb-3c5e-4709-9e0d-d059dbd91781",
+    "description": "Open the right window door behind the leather ottoman",
+    "objects": [
+      "ottoman"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "ottoman"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "ottoman",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "ottoman"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "27ee9c12-9df9-4b0c-ad22-f28031462f07",
+    "description": "Open the top drawer of the cabinet located on the left side of the couch",
+    "objects": [
+      "cabinet",
+      "sofa"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "sofa"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "left_of",
+        "objects": [
+          "sofa"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "aceb24d7-ba17-444b-a43d-89a451287137",
+    "description": "Open the top left window next to the window doors",
+    "objects": [
+      "window",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "door"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "next_to",
+        "objects": [
+          "door"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "51e0c85d-0242-45dc-a1b3-05cfa177f51e",
+    "description": "Open the white door next to the radiator",
+    "objects": [
+      "door",
+      "radiator"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "radiator"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "next_to",
+        "objects": [
+          "radiator"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "321eea14-e669-4eb1-86b7-5b8aff298fd0",
+    "description": "Plug the device in the socket to the left of the leather couch",
+    "objects": [
+      "power outlet",
+      "leather sofa"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [
+      "leather sofa"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "left_of",
+        "objects": [
+          "leather sofa"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "power outlet"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "59fb2537-40ac-446d-9481-dcd46ce7c41b",
+    "description": "Turn on the lamp on the side table next to the telephone",
+    "objects": [
+      "lamp",
+      "side table",
+      "telephone"
+    ],
+    "affordances": [
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "lamp"
+    ],
+    "locator_object": [
+      "side table",
+      "telephone"
+    ],
+    "relations": [
+      {
+        "subject": "lamp",
+        "relation": "on",
+        "objects": [
+          "side table"
+        ]
+      },
+      {
+        "subject": "side table",
+        "relation": "next_to",
+        "objects": [
+          "telephone"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "lamp",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "lamp"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438775",
+    "desc_id": "59dd30c8-1474-4eb9-a39e-8f9137632af9",
+    "description": "Unplug the lamp on the cabinet next to the glass door",
+    "objects": [
+      "lamp",
+      "cabinet",
+      "glass door"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "lamp"
+    ],
+    "locator_object": [
+      "cabinet",
+      "glass door"
+    ],
+    "relations": [
+      {
+        "subject": "lamp",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "cabinet",
+        "relation": "next_to",
+        "objects": [
+          "glass door"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "lamp",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "lamp"
+    ],
+    "used_global_vocab": false
+  }
+]

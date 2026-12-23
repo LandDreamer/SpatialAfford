@@ -1,0 +1,32 @@
+# Dependencies for Python 3.11.14.
+torch==2.8.0
+torchvision==0.23.0
+torchaudio==2.8.0
+numpy==1.26.4
+PyYAML==6.0.3
+
+# SAM, geometry, tracking and evaluation.
+ultralytics==8.4.8
+opencv-python==4.11.0.86
+opencv-python-headless==4.11.0.86
+open3d==0.19.0
+pycocotools==2.0.10
+Pillow==12.0.0
+scipy==1.16.1
+imageio==2.37.0
+timm==1.0.19
+tqdm==4.66.1
+loguru==0.7.3
+omegaconf==2.3.0
+fire==0.7.1
+threadpoolctl==3.6.0
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git@dca509fe793f601edb92606367a655c15ac00fdf
+clip @ git+https://github.com/ultralytics/CLIP.git@643beff3883b5720d94b6b9c9eca12fa9fb72fb1
+
+# Local VLM inference.
+vllm==0.11.0
+transformers==4.57.1
+einops==0.8.1
+sentencepiece==0.2.1
+openai==2.6.0
+httpx==0.28.1

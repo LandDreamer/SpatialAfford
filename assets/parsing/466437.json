@@ -1,0 +1,748 @@
+[
+  {
+    "scene_id": "466437",
+    "desc_id": "9bf8909e-96f9-475e-8e38-0e0623f9c12d",
+    "description": "Adjust the temperature using the radiator dial next to the bathroom door",
+    "objects": [
+      "radiator",
+      "door"
+    ],
+    "affordances": [
+      "dial"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [
+      "door"
+    ],
+    "relations": [
+      {
+        "subject": "radiator",
+        "relation": "next_to",
+        "objects": [
+          "door"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "b7ade931-868c-43e5-a470-c6e5e9e630f3",
+    "description": "Close the door that leads to the hallway",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "3fc93181-1936-46ce-bbff-9b65838e9462",
+    "description": "Dial a number on the telephone on the nightstand",
+    "objects": [
+      "nightstand",
+      "cell phone"
+    ],
+    "affordances": [
+      "keypad",
+      "button"
+    ],
+    "main_object": [
+      "cell phone"
+    ],
+    "locator_object": [],
+    "relations": [
+      {
+        "subject": "cell phone",
+        "relation": "on",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cell phone",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "nightstand"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "1bca5d90-5404-423e-86dc-f465a047a1f5",
+    "description": "Open the bottom drawer of the wooden nightstand with the books on top",
+    "objects": [
+      "nightstand",
+      "books"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "nightstand",
+      "books"
+    ],
+    "relations": [
+      {
+        "subject": "books",
+        "relation": "on_top_of",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "e7121d04-a07d-4156-9686-dbb355893feb",
+    "description": "Open the bottom right drawer of the cabinet with the mirror and beauty products on top",
+    "objects": [
+      "cabinet",
+      "mirror"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "mirror"
+    ],
+    "relations": [
+      {
+        "subject": "mirror",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "97aae7a8-e764-4986-9f49-1b4bb9a901af",
+    "description": "Open the left drawer of the wooden valet stand",
+    "objects": [
+      "valet stand"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "valet stand"
+    ],
+    "locator_object": [
+      "valet stand"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "valet stand",
+      "relation": "on"
+    },
+    "on_object": [
+      "valet stand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "40aa288f-f9d3-49ba-87e5-fde7687a8a0b",
+    "description": "Open the leftmost closet door",
+    "objects": [
+      "closet"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "closet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "closet",
+      "relation": "on"
+    },
+    "on_object": [
+      "closet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "9c1810fb-319b-4a2e-9045-36dec895a86c",
+    "description": "Open the nightstand door with the tablet on top",
+    "objects": [
+      "nightstand",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [
+      "nightstand"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "c2ebaa6a-9448-49b7-bd46-8fc5bca4ef3e",
+    "description": "Open the right drawer of the wooden valet stand",
+    "objects": [
+      "drawer",
+      "valet stand"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "valet stand"
+    ],
+    "locator_object": [
+      "valet stand"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "valet stand",
+      "relation": "on"
+    },
+    "on_object": [
+      "valet stand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "1501d8e7-0fd2-4d66-aab0-f650180fc894",
+    "description": "Open the rightmost closet door with the built-in mirror",
+    "objects": [
+      "closet",
+      "mirror"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "closet"
+    ],
+    "locator_object": [
+      "mirror"
+    ],
+    "relations": [
+      {
+        "subject": "mirror",
+        "relation": "on",
+        "objects": [
+          "closet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "closet",
+      "relation": "on"
+    },
+    "on_object": [
+      "closet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "a85519ad-db2b-43c7-8c5b-f2419fc4e6a8",
+    "description": "Open the second from the right closet door",
+    "objects": [
+      "closet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "closet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "closet",
+      "relation": "on"
+    },
+    "on_object": [
+      "closet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "dce1a73a-ff7c-4583-9a17-27a1bb78ba50",
+    "description": "Open the second-row, left drawer of the cabinet with the mirror and beauty products on top",
+    "objects": [
+      "cabinet",
+      "mirror"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "mirror"
+    ],
+    "relations": [
+      {
+        "subject": "mirror",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "d7edf5a5-8517-4ebb-b61d-afb1496e38bf",
+    "description": "Open the second-row, right drawer of the cabinet with the mirror and beauty products on top",
+    "objects": [
+      "cabinet",
+      "mirror"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "mirror"
+    ],
+    "relations": [
+      {
+        "subject": "mirror",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "57b6a5d3-f031-42b3-926b-1219d3d1909b",
+    "description": "Open the small red jewelry box next to the mirror on the cabinet",
+    "objects": [
+      "jewelry box",
+      "mirror",
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "jewelry box"
+    ],
+    "locator_object": [
+      "mirror",
+      "cabinet"
+    ],
+    "relations": [
+      {
+        "subject": "jewelry box",
+        "relation": "next_to",
+        "objects": [
+          "mirror"
+        ]
+      },
+      {
+        "subject": "mirror",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "jewelry box",
+      "relation": "on"
+    },
+    "on_object": [
+      "jewelry box"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "b31b95ae-09fc-49bc-a4ea-168d0ebd1b09",
+    "description": "Open the third from the left closet door",
+    "objects": [
+      "closet"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "closet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "closet",
+      "relation": "on"
+    },
+    "on_object": [
+      "closet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "7640da2c-44de-4bc2-85e8-fe524c0af2a8",
+    "description": "Open the top drawer of the wooden nightstand with the books on top",
+    "objects": [
+      "nightstand",
+      "books"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "nightstand",
+      "books"
+    ],
+    "relations": [
+      {
+        "subject": "books",
+        "relation": "on_top_of",
+        "objects": [
+          "nightstand"
+        ]
+      },
+      {
+        "subject": "cabinet",
+        "relation": "on",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "717cc5e2-16f5-47b1-bf6e-2bc57da9c70c",
+    "description": "Open the top left drawer of the cabinet with the mirror and beauty products on top",
+    "objects": [
+      "cabinet",
+      "mirror"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "mirror"
+    ],
+    "relations": [
+      {
+        "subject": "mirror",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "00da900a-d63e-46e9-ac78-bf6cba0229f1",
+    "description": "Open the top right drawer of the cabinet with the mirror and beauty products on top",
+    "objects": [
+      "cabinet",
+      "mirror"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "mirror"
+    ],
+    "relations": [
+      {
+        "subject": "mirror",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "cd6ad92a-aa30-4fd0-9798-075a807318c9",
+    "description": "Open the window next to the closet",
+    "objects": [
+      "window"
+    ],
+    "affordances": [
+      "handle",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "e0fe364b-dc48-4488-a9c1-a44ef5fb8866",
+    "description": "Open the window next to the nightstand",
+    "objects": [
+      "window",
+      "nightstand"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "nightstand"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "next_to",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "e225590d-ae41-4069-bb35-768fe3a91c79",
+    "description": "Turn on the bathroom light",
+    "objects": [
+      "light switch"
+    ],
+    "affordances": [
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "light fixture"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466437",
+    "desc_id": "0a070768-75c0-434e-8155-a805814768e6",
+    "description": "Turn on the ceiling light",
+    "objects": [
+      "ceiling light",
+      "light switch"
+    ],
+    "affordances": [
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  }
+]

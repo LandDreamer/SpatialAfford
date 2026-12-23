@@ -1,0 +1,554 @@
+[
+  {
+    "scene_id": "466162",
+    "desc_id": "8ede1872-defa-4599-924f-e9d41ac64c09",
+    "description": "Adjust the lighting using the dimmer switch next to the door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "dimmer switch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "door"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "56fc664c-151c-4e9b-a9b9-9998b644fe4b",
+    "description": "Close the bedroom door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "bc1399ca-8677-44c4-8aea-73248285b339",
+    "description": "Open the bottom blue closet door to the right of the fireplace",
+    "objects": [
+      "fireplace",
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "fireplace"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "right_of",
+        "objects": [
+          "fireplace"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "58d4ab4f-6c53-4abc-bdb4-0b2184a551c9",
+    "description": "Open the bottom blue closet drawer to the right of the fireplace",
+    "objects": [
+      "fireplace"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "fireplace"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "fireplace",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "fireplace"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "1d048572-5096-4285-9319-7d6390d99c87",
+    "description": "Open the bottom drawer of the blue closet near the window",
+    "objects": [
+      "window"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "window"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "9813bfd4-ab20-4628-ab89-4709a120ff71",
+    "description": "Open the bottom drawer of the cabinet with the beauty products on top",
+    "objects": [
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "f23d6d03-8d41-4d03-99e4-2a79c289a3e0",
+    "description": "Open the left blue closet door near the window",
+    "objects": [
+      "window",
+      "wardrobe"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "wardrobe"
+    ],
+    "locator_object": [
+      "window"
+    ],
+    "relations": [
+      {
+        "subject": "wardrobe",
+        "relation": "near",
+        "objects": [
+          "window"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "wardrobe",
+      "relation": "on"
+    },
+    "on_object": [
+      "wardrobe"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "0ec640ea-0f70-4921-94fe-b676147a0102",
+    "description": "Open the left blue closet door to the right of the fireplace",
+    "objects": [
+      "wardrobe",
+      "fireplace"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "wardrobe"
+    ],
+    "locator_object": [
+      "fireplace"
+    ],
+    "relations": [
+      {
+        "subject": "wardrobe",
+        "relation": "right_of",
+        "objects": [
+          "fireplace"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "wardrobe",
+      "relation": "on"
+    },
+    "on_object": [
+      "wardrobe"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "a9d2acb5-4672-40a8-b645-3efba58e15f5",
+    "description": "Open the right blue closet door near the window",
+    "objects": [
+      "wardrobe",
+      "window"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob"
+    ],
+    "main_object": [
+      "wardrobe"
+    ],
+    "locator_object": [
+      "window"
+    ],
+    "relations": [
+      {
+        "subject": "wardrobe",
+        "relation": "near",
+        "objects": [
+          "window"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "wardrobe",
+      "relation": "on"
+    },
+    "on_object": [
+      "wardrobe"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "6e95f528-9266-43eb-b904-3732428c7029",
+    "description": "Open the right blue closet door to the right of the fireplace",
+    "objects": [
+      "wardrobe",
+      "fireplace"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "wardrobe"
+    ],
+    "locator_object": [
+      "fireplace"
+    ],
+    "relations": [
+      {
+        "subject": "wardrobe",
+        "relation": "right_of",
+        "objects": [
+          "fireplace"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "wardrobe",
+      "relation": "on"
+    },
+    "on_object": [
+      "wardrobe"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "b10c9ab9-8c68-48b2-a95e-6be3bdc4d766",
+    "description": "Open the second drawer of the cabinet with the beauty products on top",
+    "objects": [
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "d74af54a-ff88-49bc-8280-9eb7b9766fa6",
+    "description": "Open the third drawer of the cabinet with the beauty products on top",
+    "objects": [
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "ef816754-585f-4d42-87bf-8d7f2e2d1fae",
+    "description": "Open the top left drawer of the cabinet with the beauty products on top",
+    "objects": [
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "dd35f90f-0b80-4db3-9f9c-963d5e346f27",
+    "description": "Open the top right drawer of the cabinet with the beauty products on top",
+    "objects": [
+      "cabinet",
+      "lotion bottle",
+      "cream tube"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "lotion bottle",
+      "cream tube"
+    ],
+    "relations": [
+      {
+        "subject": "lotion bottle",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "cream tube",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "5a54c80a-01ad-4d25-8902-ce990c39ae94",
+    "description": "Open the window above the radiator",
+    "objects": [
+      "window",
+      "radiator"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "radiator"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "above",
+        "objects": [
+          "radiator"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "34a155cd-fc04-4c3b-b4a1-56473b6d8883",
+    "description": "Plug the device in one of the sockets next to the fireplace",
+    "objects": [
+      "fireplace",
+      "power outlet"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [
+      "fireplace"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "next_to",
+        "objects": [
+          "fireplace"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "on"
+    },
+    "on_object": [
+      "power outlet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466162",
+    "desc_id": "96d8570f-8c99-4c30-b502-ed5a5b7133f7",
+    "description": "Turn on the faucet",
+    "objects": [
+      "faucet"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "lever"
+    ],
+    "main_object": [
+      "faucet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "faucet",
+      "relation": "on"
+    },
+    "on_object": [
+      "faucet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  }
+]

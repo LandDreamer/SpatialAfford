@@ -1,0 +1,15 @@
+# Optional SAM3.1 video backend; unspecified settings inherit default.yaml.
+extends: default.yaml
+run_dir: runs/sam31_optional
+frame_stride: 1
+checkpoints:
+  sam3: checkpoints/sam3.1_multiplex.pt
+presegment:
+  vocabulary_mode: scene_vlm
+  backend: sam31
+  api: official
+  max_prompts: 100
+  detection_confidence: 0.4
+  new_detection_confidence: 0.65
+tracking_frame_stride: 5
+scene_object_vocab_dir: assets/scene_object_vocab

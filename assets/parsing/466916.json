@@ -1,0 +1,810 @@
+[
+  {
+    "scene_id": "466916",
+    "desc_id": "c49b3990-80da-49e1-b6ec-a5ae7b651504",
+    "description": "Adjust the power of the humidifier",
+    "objects": [
+      "remote control"
+    ],
+    "affordances": [
+      "remote control",
+      "button",
+      "power button"
+    ],
+    "main_object": [
+      "remote control"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "remote control",
+      "relation": "on"
+    },
+    "on_object": [
+      "remote control"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "7dd39359-8014-44eb-9f04-67f77e3958ef",
+    "description": "Open the glass door that leads to the patio",
+    "objects": [
+      "glass",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "glass"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "glass"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "74c4aa3d-adf8-4c3f-a0f7-3b01d8aeae5a",
+    "description": "Open the left door of the TV stand",
+    "objects": [
+      "TV stand",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "TV stand"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "TV stand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "97c833e2-b371-4865-ae8a-1d6b5b57a371",
+    "description": "Open the left door of the display cabinet with the lamp and printer on top",
+    "objects": [
+      "door",
+      "cabinet",
+      "printer"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "printer"
+    ],
+    "relations": [
+      {
+        "subject": "printer",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "937d51c1-cd45-40b7-8bf2-6028d48e5449",
+    "description": "Open the left door of the wooden cabinet located directly to the right of the doorway",
+    "objects": [
+      "door",
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "85624846-4984-474b-8685-a517b6d3045f",
+    "description": "Open the left door of the wooden cabinet located directly under the shelf with the picture frames",
+    "objects": [
+      "door",
+      "cabinet",
+      "shelf",
+      "picture frame"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "shelf",
+      "picture frame"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "left_of",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "cabinet",
+        "relation": "under",
+        "objects": [
+          "shelf"
+        ]
+      },
+      {
+        "subject": "picture frame",
+        "relation": "on",
+        "objects": [
+          "shelf"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "1e9415e5-e340-4da5-9241-7c9082b1b6f6",
+    "description": "Open the left door of the wooden display cabinet to the left of the paintings",
+    "objects": [
+      "door",
+      "cabinet",
+      "painting"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "painting"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "cabinet",
+        "relation": "left_of",
+        "objects": [
+          "painting"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "e2759965-d8ea-4ad1-94dd-1eb5e76e7537",
+    "description": "Open the left window above the couch",
+    "objects": [
+      "window",
+      "sofa"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "sofa"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "above",
+        "objects": [
+          "sofa"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "b6783298-eac4-4add-a793-ac5b784b326b",
+    "description": "Open the right door of the TV stand",
+    "objects": [
+      "TV stand",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "TV stand"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "right_of",
+        "objects": [
+          "TV stand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "f0638570-710e-4f6f-82ca-c039e0e19385",
+    "description": "Open the right door of the display cabinet with the lamp and printer on top",
+    "objects": [
+      "door",
+      "cabinet",
+      "printer"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "printer"
+    ],
+    "relations": [
+      {
+        "subject": "printer",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "door",
+        "relation": "right_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "17cd0dbe-932c-42f4-a171-26c3ec57b479",
+    "description": "Open the right door of the wooden cabinet located directly to the right of the doorway",
+    "objects": [
+      "cabinet",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "bb630cf4-2085-42db-aa1c-31b85bd776df",
+    "description": "Open the right door of the wooden cabinet located directly under the shelf with the picture frames",
+    "objects": [
+      "door",
+      "cabinet",
+      "shelf",
+      "picture frame"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "shelf",
+      "picture frame"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "under",
+        "objects": [
+          "shelf"
+        ]
+      },
+      {
+        "subject": "picture frame",
+        "relation": "on",
+        "objects": [
+          "shelf"
+        ]
+      },
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "31317905-b5ca-4d31-92a2-81bdd52e789b",
+    "description": "Open the right door of the wooden display cabinet to the left of the paintings",
+    "objects": [
+      "door",
+      "cabinet",
+      "painting"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "painting"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "cabinet",
+        "relation": "left_of",
+        "objects": [
+          "painting"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "fcba124a-85b9-4e5e-8c28-01976f927542",
+    "description": "Open the right window above the couch",
+    "objects": [
+      "window",
+      "sofa"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "sofa"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "above",
+        "objects": [
+          "sofa"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "be3f2542-0036-46fe-8491-ca0fc7a17faa",
+    "description": "Play a game using the left joystick on the shelf of the TV stand",
+    "objects": [
+      "game controller",
+      "shelf",
+      "TV stand"
+    ],
+    "affordances": [
+      "left joystick"
+    ],
+    "main_object": [
+      "shelf"
+    ],
+    "locator_object": [
+      "TV stand"
+    ],
+    "relations": [
+      {
+        "subject": "shelf",
+        "relation": "on",
+        "objects": [
+          "TV stand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "shelf",
+      "relation": "on"
+    },
+    "on_object": [
+      "shelf"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "85b96697-00dd-4bd5-8b5f-3a3e2d94daea",
+    "description": "Play a game using the right joystick on the shelf of the TV stand",
+    "objects": [
+      "shelf",
+      "TV stand"
+    ],
+    "affordances": [
+      "joystick"
+    ],
+    "main_object": [
+      "shelf"
+    ],
+    "locator_object": [
+      "TV stand"
+    ],
+    "relations": [
+      {
+        "subject": "shelf",
+        "relation": "on",
+        "objects": [
+          "TV stand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "shelf",
+      "relation": "on"
+    },
+    "on_object": [
+      "shelf"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "a427fd7d-381e-454a-8343-1ec623ebde95",
+    "description": "Regulate the temperature using the radiator dial next to the glass door",
+    "objects": [
+      "radiator",
+      "glass",
+      "door"
+    ],
+    "affordances": [
+      "dial"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [
+      "glass",
+      "door"
+    ],
+    "relations": [
+      {
+        "subject": "radiator",
+        "relation": "next_to",
+        "objects": [
+          "door"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "f30f1ae6-8a58-468a-8b9b-7212dab54495",
+    "description": "Turn on the TV using one of the remotes on the TV stand",
+    "objects": [
+      "tv",
+      "remote control",
+      "TV stand"
+    ],
+    "affordances": [
+      "remote control",
+      "button",
+      "power button"
+    ],
+    "main_object": [
+      "remote control"
+    ],
+    "locator_object": [
+      "TV stand",
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "remote control",
+        "relation": "on",
+        "objects": [
+          "TV stand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "remote control",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "remote control"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "937be5ad-7a1e-41a1-a6ca-b975a77178d1",
+    "description": "Turn on the ceiling light",
+    "objects": [
+      "light switch"
+    ],
+    "affordances": [
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466916",
+    "desc_id": "b2802405-e3fa-47bf-a519-46741c3719b1",
+    "description": "Turn on the table lamp next to the printer",
+    "objects": [
+      "table lamp",
+      "printer"
+    ],
+    "affordances": [
+      "switch",
+      "button",
+      "knob"
+    ],
+    "main_object": [
+      "table lamp"
+    ],
+    "locator_object": [
+      "printer"
+    ],
+    "relations": [
+      {
+        "subject": "table lamp",
+        "relation": "next_to",
+        "objects": [
+          "printer"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "table lamp",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "table lamp"
+    ],
+    "used_global_vocab": false
+  }
+]

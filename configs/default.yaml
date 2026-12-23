@@ -1,0 +1,52 @@
+# Main profile: verified SAM3 question vocabulary and observed track views.
+seed: 2026
+data_root: data/scenefun3d/val_set
+scene_json_root: null
+parsing_dir: assets/parsing
+run_dir: runs/qwen
+gt_dir: data/scenefun3d/val_set_gt_affordance_grounding
+scenes: []
+models:
+- qwen
+gpus:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+cpu_workers: 16
+frame_stride: 5
+checkpoints:
+  sam3: checkpoints/sam3.pt
+  sam2: checkpoints/sam2.1_l.pt
+  qwen: checkpoints/Qwen3-VL-8B-Thinking
+  molmo: checkpoints/Molmo-7B-D-0924
+  molmo2: checkpoints/Molmo2-8B
+presegment:
+  vocabulary_mode: scene_questions
+  backend: sam3
+  api: ultralytics
+  confidence: 0.1
+  scale: 1.0
+  half: true
+  max_prompts: 0
+  min_count: 1
+tracking_frame_stride: 1
+containment_same_class_only: true
+select_all_rgb_frames: false
+cvc_select_all_rgb_frames: false
+inference:
+  cvc_batch_size:
+    qwen: 8
+    molmo: 2
+    molmo2: 1
+  grounding_batch_size:
+    qwen: 256
+    molmo: 8
+    molmo2: 4
+python: python
+vlm_python: python
+presegment_python: python

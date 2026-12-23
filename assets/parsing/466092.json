@@ -1,0 +1,596 @@
+[
+  {
+    "scene_id": "466092",
+    "desc_id": "30834db4-2097-4c21-bbca-0f63d7d2c111",
+    "description": "Close the door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "8989704f-33d3-4259-9525-02abbd3fce06",
+    "description": "Control the light intensity with the dimmer switch next to the door",
+    "objects": [
+      "light switch"
+    ],
+    "affordances": [
+      "dimmer switch",
+      "switch"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [
+      "light switch"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "e8ef3dcd-3e4b-4b5e-bc0a-86c4b235c52c",
+    "description": "Control the temperature using the radiator dial next to the office desk",
+    "objects": [
+      "radiator",
+      "desk"
+    ],
+    "affordances": [
+      "dial",
+      "knob"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [
+      "desk"
+    ],
+    "relations": [
+      {
+        "subject": "radiator",
+        "relation": "next_to",
+        "objects": [
+          "desk"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "1f30aca2-8496-410f-832e-4f9b42e4caad",
+    "description": "Lock the door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "lock",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "405cc503-b789-4636-bbf2-6ab863b06ca3",
+    "description": "Open the left cabinet door with the TV on top",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "tv",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "d6a21cae-e223-489b-b91e-bbd2029a20c1",
+    "description": "Open the left cabinet door with the picture frames on top",
+    "objects": [
+      "cabinet",
+      "picture frame"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "picture frame"
+    ],
+    "relations": [
+      {
+        "subject": "picture frame",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "a0874a53-0d32-458c-baac-b62ce22b81fe",
+    "description": "Open the left drawer of the desk with the laptop on top",
+    "objects": [
+      "desk",
+      "laptop"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "desk"
+    ],
+    "locator_object": [
+      "laptop"
+    ],
+    "relations": [
+      {
+        "subject": "laptop",
+        "relation": "on_top_of",
+        "objects": [
+          "desk"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "desk",
+      "relation": "on"
+    },
+    "on_object": [
+      "desk"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "f8cef654-14da-4253-8213-89c8479c95bc",
+    "description": "Open the right cabinet door with the TV on top",
+    "objects": [
+      "cabinet",
+      "tv"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "tv"
+    ],
+    "relations": [
+      {
+        "subject": "tv",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "476a19a0-cfb0-4549-9bec-b0c1b07eff65",
+    "description": "Open the right cabinet door with the picture frames on top",
+    "objects": [
+      "cabinet",
+      "picture frame"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "picture frame"
+    ],
+    "relations": [
+      {
+        "subject": "picture frame",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "docabinetor"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "a360e994-b06a-4476-9882-429ef164e940",
+    "description": "Open the right drawer of the desk with the laptop on top",
+    "objects": [
+      "desk",
+      "laptop"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "desk"
+    ],
+    "locator_object": [
+      "laptop"
+    ],
+    "relations": [
+      {
+        "subject": "laptop",
+        "relation": "on_top_of",
+        "objects": [
+          "desk"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "desk",
+      "relation": "on"
+    },
+    "on_object": [
+      "desk"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "7891492c-dcd8-4c92-b939-7a7f2c671b37",
+    "description": "Open the window behind the table with the flower vase",
+    "objects": [
+      "window",
+      "table",
+      "flower",
+      "vase"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "table",
+      "vase",
+      "flower"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "behind",
+        "objects": [
+          "table"
+        ]
+      },
+      {
+        "subject": "vase",
+        "relation": "on",
+        "objects": [
+          "table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "91246d02-d86f-425f-a0b3-31b4f5c14549",
+    "description": "Open the window on the right behind the chair",
+    "objects": [
+      "window",
+      "chair"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "chair"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "right_of",
+        "objects": [
+          "chair"
+        ]
+      },
+      {
+        "subject": "window",
+        "relation": "behind",
+        "objects": [
+          "chair"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "d2f1a848-eda8-485d-a6b5-59f866df12e1",
+    "description": "Turn on the TV using one of the remotes on the coffee table",
+    "objects": [
+      "tv",
+      "remote control",
+      "coffee table"
+    ],
+    "affordances": [
+      "remote control",
+      "button"
+    ],
+    "main_object": [
+      "tv"
+    ],
+    "locator_object": [
+      "remote control",
+      "coffee table"
+    ],
+    "relations": [
+      {
+        "subject": "remote control",
+        "relation": "on",
+        "objects": [
+          "coffee table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "tv",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "tv"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "c9166d96-b92b-4e6d-8ab9-5bdf0fb71792",
+    "description": "Turn on the lamp on the table to the left of the red couch",
+    "objects": [
+      "lamp",
+      "table"
+    ],
+    "affordances": [
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "lamp"
+    ],
+    "locator_object": [
+      "table"
+    ],
+    "relations": [
+      {
+        "subject": "lamp",
+        "relation": "on",
+        "objects": [
+          "table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "lamp",
+      "relation": "on"
+    },
+    "on_object": [
+      "lamp"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "2663c719-ec5c-49c5-a49e-95a651b4ff45",
+    "description": "Turn on the table lamp on the desk",
+    "objects": [
+      "table lamp",
+      "desk"
+    ],
+    "affordances": [
+      "switch",
+      "button",
+      "knob"
+    ],
+    "main_object": [
+      "table lamp"
+    ],
+    "locator_object": [
+      "desk"
+    ],
+    "relations": [
+      {
+        "subject": "table lamp",
+        "relation": "on",
+        "objects": [
+          "desk"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "table lamp",
+      "relation": "on"
+    },
+    "on_object": [
+      "table lamp"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466092",
+    "desc_id": "45c550d9-929c-4642-9bac-1e3d791880ae",
+    "description": "Unplug the lamp on the desk",
+    "objects": [
+      "lamp",
+      "desk"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "lamp"
+    ],
+    "locator_object": [
+      "desk"
+    ],
+    "relations": [
+      {
+        "subject": "lamp",
+        "relation": "on",
+        "objects": [
+          "desk"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "lamp",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "lamp"
+    ],
+    "used_global_vocab": false
+  }
+]

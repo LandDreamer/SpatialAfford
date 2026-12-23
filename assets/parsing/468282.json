@@ -1,0 +1,327 @@
+[
+  {
+    "scene_id": "468282",
+    "desc_id": "9b5e7fa7-c7d2-4692-a2f5-8b337552c2ed",
+    "description": "Activate the socket between the mirrors",
+    "objects": [
+      "mirror"
+    ],
+    "affordances": [
+      "switch",
+      "button",
+      "plug"
+    ],
+    "main_object": [
+      "mirror"
+    ],
+    "locator_object": [
+      "mirror"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "mirror",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "mirror"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468282",
+    "desc_id": "5b36bfc9-9bfc-4cfd-8ff2-298e2abc7714",
+    "description": "Close the bathroom door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468282",
+    "desc_id": "e1441bb0-5916-4a24-ba14-405104e20435",
+    "description": "Close the right cabinet door above the washing machine",
+    "objects": [
+      "cabinet",
+      "washing machine"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "washing machine"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "above",
+        "objects": [
+          "washing machine"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468282",
+    "desc_id": "9b8a00f3-8066-446a-86ba-737b2d4891a9",
+    "description": "Close the shower door",
+    "objects": [
+      "shower door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "shower door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "shower door",
+      "relation": "on"
+    },
+    "on_object": [
+      "shower door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468282",
+    "desc_id": "f6f1a1e2-ca3c-4526-b56b-bdf4a1e3eead",
+    "description": "Control some functions on the washing machine using the button panel",
+    "objects": [
+      "washing machine"
+    ],
+    "affordances": [
+      "button panel",
+      "button"
+    ],
+    "main_object": [
+      "washing machine"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "washing machine",
+      "relation": "on"
+    },
+    "on_object": [
+      "washing machine"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468282",
+    "desc_id": "16a7b2c9-07e9-4b00-823b-84ae90cf08bf",
+    "description": "Flush the toilet",
+    "objects": [
+      "toilet"
+    ],
+    "affordances": [
+      "flush handle",
+      "lever",
+      "button"
+    ],
+    "main_object": [
+      "toilet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "toilet",
+      "relation": "on"
+    },
+    "on_object": [
+      "toilet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468282",
+    "desc_id": "9f874491-4aeb-45b1-9a33-60ceafeded7f",
+    "description": "Lock the bathroom door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "lock",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468282",
+    "desc_id": "16725785-88e7-431f-9c56-ac8dad3c0fe2",
+    "description": "Open the detergent drawer of the washing machine",
+    "objects": [
+      "washing machine"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "washing machine"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "washing machine",
+      "relation": "on"
+    },
+    "on_object": [
+      "washing machine"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468282",
+    "desc_id": "3eaac799-63a0-40f7-85a2-cdc9c4bd377a",
+    "description": "Open the left cabinet door above the washing machine",
+    "objects": [
+      "cabinet",
+      "washing machine"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "washing machine"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "above",
+        "objects": [
+          "washing machine"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468282",
+    "desc_id": "4492fe37-fdca-4e6b-bdbd-94708157267e",
+    "description": "Open the washing machine door",
+    "objects": [
+      "washing machine"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "washing machine"
+    ],
+    "locator_object": [
+      "washing machine"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "washing machine",
+      "relation": "on"
+    },
+    "on_object": [
+      "washing machine"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468282",
+    "desc_id": "22835a86-c774-43e5-9249-53c2dd9494bd",
+    "description": "Select a washing machine program",
+    "objects": [
+      "washing machine"
+    ],
+    "affordances": [
+      "button",
+      "knob",
+      "switch"
+    ],
+    "main_object": [
+      "washing machine"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "washing machine",
+      "relation": "on"
+    },
+    "on_object": [
+      "washing machine"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  }
+]

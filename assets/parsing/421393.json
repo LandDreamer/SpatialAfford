@@ -1,0 +1,391 @@
+[
+  {
+    "scene_id": "421393",
+    "desc_id": "729dc0d8-571c-44e5-9dc4-05045524dcf5",
+    "description": "Adjust the room's temperature using the radiator dial",
+    "objects": [
+      "radiator"
+    ],
+    "affordances": [
+      "dial"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421393",
+    "desc_id": "ca7efe7c-40ee-41a4-bb63-8a684ea99330",
+    "description": "Close the wooden bedroom door",
+    "objects": [
+      "wooden door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "wooden door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "wooden door",
+      "relation": "on"
+    },
+    "on_object": [
+      "wooden door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421393",
+    "desc_id": "5480a24d-1f63-4a93-bb2e-6687d13c3cb8",
+    "description": "Open the bottom drawer of the nightstand",
+    "objects": [
+      "drawer cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "drawer cabinet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "drawer cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "drawer cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421393",
+    "desc_id": "518dbffa-321f-4b13-ac26-00b12bfedf66",
+    "description": "Open the door that you will find on your left when exiting the room towards the hallway",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421393",
+    "desc_id": "4e6f6e3a-e986-4b49-b14f-d360976cef4b",
+    "description": "Open the left closet door",
+    "objects": [
+      "closet",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "closet"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "closet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421393",
+    "desc_id": "3e2820ab-a445-4d03-ad5f-9e73976963c4",
+    "description": "Open the right closet door",
+    "objects": [
+      "closet",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "closet"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "closet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421393",
+    "desc_id": "76c3cde8-35ca-4d86-840b-7fbb9d6d1f04",
+    "description": "Open the right part of the window",
+    "objects": [
+      "window"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch",
+      "lever"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421393",
+    "desc_id": "d481bb45-6ecb-4ab6-8380-4fe525505a9d",
+    "description": "Open the second drawer of the nightstand",
+    "objects": [
+      "drawer cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "drawer cabinet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "drawer cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "drawer cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421393",
+    "desc_id": "e252b557-ffbd-4a5b-8f01-db8303659851",
+    "description": "Open the third drawer of the nightstand",
+    "objects": [
+      "drawer cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "drawer cabinet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "drawer cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "drawer cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421393",
+    "desc_id": "8887be5e-3330-4ac2-a732-c489122b758c",
+    "description": "Open the top drawer of the nightstand",
+    "objects": [
+      "drawer cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "drawer cabinet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "drawer cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "drawer cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421393",
+    "desc_id": "090124ad-bec9-45ee-8a21-090db063c597",
+    "description": "Plug the device in the left socket between the radiator and the closet",
+    "objects": [
+      "radiator",
+      "closet"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "radiator",
+      "closet"
+    ],
+    "locator_object": [
+      "radiator",
+      "closet"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "radiator"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421393",
+    "desc_id": "a30d9276-c934-4332-915f-59f58674301c",
+    "description": "Plug the device in the right socket between the radiator and the closet",
+    "objects": [
+      "radiator",
+      "closet"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "radiator",
+      "closet"
+    ],
+    "locator_object": [
+      "radiator",
+      "closet"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "radiator"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "421393",
+    "desc_id": "561310ae-a8f4-424c-84cc-d1ecf6a00959",
+    "description": "Turn on the ceiling light using the switch next to the door",
+    "objects": [
+      "ceiling light",
+      "light switch",
+      "door"
+    ],
+    "affordances": [
+      "switch"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [
+      "ceiling light",
+      "door"
+    ],
+    "relations": [
+      {
+        "subject": "light switch",
+        "relation": "next_to",
+        "objects": [
+          "door"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  }
+]

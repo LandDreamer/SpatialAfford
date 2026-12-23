@@ -1,0 +1,1654 @@
+[
+  {
+    "scene_id": "467115",
+    "desc_id": "9004bfb6-bbb8-48d1-b8f7-71d3cc6b3c8c",
+    "description": "Adjust the stovetop's heat",
+    "objects": [
+      "stove"
+    ],
+    "affordances": [
+      "knob",
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "stove"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "stove",
+      "relation": "on"
+    },
+    "on_object": [
+      "stove"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "489639fb-811a-4088-85f1-6be8cdf5c74a",
+    "description": "Control the temperature using the radiator dial next to the TV",
+    "objects": [
+      "radiator",
+      "television"
+    ],
+    "affordances": [
+      "dial"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [
+      "television"
+    ],
+    "relations": [
+      {
+        "subject": "radiator",
+        "relation": "next_to",
+        "objects": [
+          "television"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "0b94689e-ff51-4df9-89fa-1e9a92746947",
+    "description": "Control the temperature using the radiator dial under the kitchen window",
+    "objects": [
+      "radiator",
+      "window"
+    ],
+    "affordances": [
+      "dial",
+      "knob"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [
+      "window"
+    ],
+    "relations": [
+      {
+        "subject": "radiator",
+        "relation": "under",
+        "objects": [
+          "window"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "7583eab9-291b-4ede-94d7-0d40730c7d65",
+    "description": "Open the bottom counter door directly under the electric kettle",
+    "objects": [
+      "door",
+      "kettle",
+      "countertop"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "kettle",
+      "countertop"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "under",
+        "objects": [
+          "kettle"
+        ]
+      },
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "countertop"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "d7e39642-6168-499d-a0b2-01ba4a763e97",
+    "description": "Open the bottom counter door directly under the microwave",
+    "objects": [
+      "microwave",
+      "door",
+      "countertop"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "microwave",
+      "countertop"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "under",
+        "objects": [
+          "microwave"
+        ]
+      },
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "countertop"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "212b657b-3046-43f9-b168-86169362379c",
+    "description": "Open the bottom counter drawer directly under the teacups",
+    "objects": [
+      "cup",
+      "cabinet drawer"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet drawer"
+    ],
+    "locator_object": [
+      "cup"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet drawer",
+        "relation": "under",
+        "objects": [
+          "cup"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "ec1ceb8b-4ebc-4798-b51b-870018eee82c",
+    "description": "Open the bottom, left cabinet drawer located to the left of the dining table",
+    "objects": [
+      "cabinet drawer",
+      "table"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet drawer"
+    ],
+    "locator_object": [
+      "table"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet drawer",
+        "relation": "left_of",
+        "objects": [
+          "table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "57b979ae-aef9-4e32-9ef7-7ae07c7c6c4e",
+    "description": "Open the bottom, right cabinet drawer located to the left of the dining table",
+    "objects": [
+      "cabinet drawer",
+      "table"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet drawer"
+    ],
+    "locator_object": [
+      "table"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet drawer",
+        "relation": "left_of",
+        "objects": [
+          "table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "d3b658d3-76d1-46b7-841e-035d5b460768",
+    "description": "Open the cabinet door above the dish dryer",
+    "objects": [
+      "cabinet",
+      "door",
+      "dish rack"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "dish rack"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "door",
+        "relation": "above",
+        "objects": [
+          "dish rack"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "62e5927e-55d5-40a9-b2d9-9e879e93750b",
+    "description": "Open the cabinet door above the microwave",
+    "objects": [
+      "cabinet",
+      "door",
+      "microwave"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "microwave"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "door",
+        "relation": "above",
+        "objects": [
+          "microwave"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "ca4329e9-a608-4908-a489-a9e78a2bc1b0",
+    "description": "Open the cabinet door above the sink",
+    "objects": [
+      "cabinet",
+      "door",
+      "sink"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "sink"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "door",
+        "relation": "above",
+        "objects": [
+          "sink"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "6e6fb6ff-7cdd-41c5-8d21-05dd30ca3e0f",
+    "description": "Open the cabinet door above the teacups",
+    "objects": [
+      "cabinet",
+      "door",
+      "cup"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "cup"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "door",
+        "relation": "above",
+        "objects": [
+          "cup"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "fde76007-8d6e-459e-91b2-631cdf858c35",
+    "description": "Open the cabinet door directly to the left of the range hood",
+    "objects": [
+      "cabinet",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "1632fe22-5686-4c28-984f-41d87af972d4",
+    "description": "Open the cabinet door directly to the right of the range hood",
+    "objects": [
+      "cabinet",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "1f233c36-2abc-4ab8-b223-5ec35274a29c",
+    "description": "Open the counter door directly under the kitchen sink",
+    "objects": [
+      "door",
+      "sink"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "sink"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "under",
+        "objects": [
+          "sink"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "2742f5a9-d7a9-408f-b314-ec22601b73ad",
+    "description": "Open the counter drawer directly under the dish drainer",
+    "objects": [
+      "dish rack",
+      "cabinet drawer",
+      "countertop"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet drawer"
+    ],
+    "locator_object": [
+      "dish rack",
+      "countertop"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet drawer",
+        "relation": "under",
+        "objects": [
+          "dish rack"
+        ]
+      },
+      {
+        "subject": "cabinet drawer",
+        "relation": "on",
+        "objects": [
+          "countertop"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "59b08ea9-f091-45c4-ad78-8ee6ae677311",
+    "description": "Open the drawer under the oven",
+    "objects": [
+      "oven"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "oven"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "oven",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "oven"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "3ef56c7b-a26b-4d86-a6cc-17ed76d9edd8",
+    "description": "Open the freezer",
+    "objects": [
+      "refrigerator"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "refrigerator"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "refrigerator",
+      "relation": "on"
+    },
+    "on_object": [
+      "refrigerator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "6aba2172-98f0-41f4-b7b2-71c5031ea652",
+    "description": "Open the fridge",
+    "objects": [
+      "refrigerator"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "refrigerator"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "refrigerator",
+      "relation": "on"
+    },
+    "on_object": [
+      "refrigerator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "d3087083-5879-4c25-837e-38d7d1655556",
+    "description": "Open the kitchen counter door to the left of the oven",
+    "objects": [
+      "countertop",
+      "door",
+      "oven"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "countertop",
+      "oven"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "left_of",
+        "objects": [
+          "oven"
+        ]
+      },
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "countertop"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "00b00a1e-c27b-49bf-b733-bd184b8583a0",
+    "description": "Open the microwave door",
+    "objects": [
+      "microwave",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "button",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "microwave"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "microwave"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "c858a2f5-0e47-457a-a09c-26d77bef4ce0",
+    "description": "Open the middle counter drawer directly under the teacups",
+    "objects": [
+      "cabinet drawer",
+      "cup",
+      "countertop"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet drawer"
+    ],
+    "locator_object": [
+      "cup",
+      "countertop"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet drawer",
+        "relation": "under",
+        "objects": [
+          "cup"
+        ]
+      },
+      {
+        "subject": "cabinet drawer",
+        "relation": "on",
+        "objects": [
+          "countertop"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "80b54aac-9e78-45c3-b7f5-52c68a36e12c",
+    "description": "Open the oven door",
+    "objects": [
+      "oven",
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "oven"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "oven"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "707f3bb5-4590-44d5-ae41-546e8a5c6b72",
+    "description": "Open the second-row, left cabinet drawer located to the left of the dining table",
+    "objects": [
+      "cabinet drawer",
+      "table"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet drawer"
+    ],
+    "locator_object": [
+      "table"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet drawer",
+        "relation": "left_of",
+        "objects": [
+          "table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "022fda76-2ff7-4f76-bfce-1650149d1237",
+    "description": "Open the second-row, right cabinet drawer located to the left of the dining table",
+    "objects": [
+      "cabinet drawer",
+      "table"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet drawer"
+    ],
+    "locator_object": [
+      "table"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet drawer",
+        "relation": "left_of",
+        "objects": [
+          "table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "810d7db6-34ad-4ea2-ba50-ff00fbfe7356",
+    "description": "Open the top counter drawer directly under the electric kettle",
+    "objects": [
+      "kettle",
+      "cabinet drawer",
+      "countertop"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet drawer"
+    ],
+    "locator_object": [
+      "kettle",
+      "countertop"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet drawer",
+        "relation": "under",
+        "objects": [
+          "kettle"
+        ]
+      },
+      {
+        "subject": "cabinet drawer",
+        "relation": "on",
+        "objects": [
+          "countertop"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "4861148e-8bd1-478e-a632-c548d36e79d3",
+    "description": "Open the top counter drawer directly under the microwave",
+    "objects": [
+      "microwave",
+      "cabinet drawer",
+      "countertop"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet drawer"
+    ],
+    "locator_object": [
+      "microwave",
+      "countertop"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet drawer",
+        "relation": "under",
+        "objects": [
+          "microwave"
+        ]
+      },
+      {
+        "subject": "cabinet drawer",
+        "relation": "on",
+        "objects": [
+          "countertop"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "f84ded76-627b-4950-aa16-d52335e55f42",
+    "description": "Open the top counter drawer directly under the teacups",
+    "objects": [
+      "cabinet drawer",
+      "cup",
+      "countertop"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet drawer"
+    ],
+    "locator_object": [
+      "cup",
+      "countertop"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet drawer",
+        "relation": "on",
+        "objects": [
+          "countertop"
+        ]
+      },
+      {
+        "subject": "cabinet drawer",
+        "relation": "under",
+        "objects": [
+          "cup"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "da7f5c2a-bd01-4958-b0e3-9fe1e6000c2b",
+    "description": "Open the top left cabinet door located to the left of the dining table",
+    "objects": [
+      "cabinet",
+      "door",
+      "table"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "table"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "door",
+        "relation": "left_of",
+        "objects": [
+          "table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "e0a55b57-3684-4233-a85a-32eaf35a46cb",
+    "description": "Open the top middle cabinet door located to the left of the dining table",
+    "objects": [
+      "cabinet",
+      "door",
+      "table"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "table"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "41789392-51e3-42c9-842d-4b9269044e8c",
+    "description": "Open the top right cabinet door located to the left of the dining table",
+    "objects": [
+      "cabinet",
+      "door",
+      "table"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "table"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "left_of",
+        "objects": [
+          "table"
+        ]
+      },
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "d0f6d4a8-e350-4414-905f-d5743df3c57f",
+    "description": "Plug the device in one of the sockets next to the dish drainer",
+    "objects": [
+      "power outlet",
+      "dish rack"
+    ],
+    "affordances": [
+      "socket"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [
+      "dish rack"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "next_to",
+        "objects": [
+          "dish rack"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "on"
+    },
+    "on_object": [
+      "power outlet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "f9c40298-0363-4249-8a89-a2d45d6c5ef9",
+    "description": "Plug the device in the bottom socket above the kitchen counter",
+    "objects": [
+      "power outlet",
+      "countertop"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [
+      "countertop"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "above",
+        "objects": [
+          "countertop"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "on"
+    },
+    "on_object": [
+      "power outlet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "79a37056-3215-42a7-b3d8-bd1d1046ddda",
+    "description": "Plug the device in the socket next to the stereo system",
+    "objects": [
+      "power outlet",
+      "stereo system"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [
+      "stereo system"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "next_to",
+        "objects": [
+          "stereo system"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "power outlet"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "31d64faf-c787-438d-8c18-962af484d33c",
+    "description": "Plug the device in the socket to the right of the couch",
+    "objects": [
+      "power outlet",
+      "sofa"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [
+      "sofa"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "right_of",
+        "objects": [
+          "sofa"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "power outlet"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "8a71e45f-ef1a-4505-a27e-7f78afc8b894",
+    "description": "Plug the device in the top socket above the kitchen counter",
+    "objects": [
+      "power outlet",
+      "countertop"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [
+      "countertop"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "above",
+        "objects": [
+          "countertop"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "on"
+    },
+    "on_object": [
+      "power outlet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "7b8dd2e9-dd7e-4356-bfb3-ac2dbfb0347b",
+    "description": "Select a function on the kitchen range hood",
+    "objects": [
+      "vent"
+    ],
+    "affordances": [
+      "button",
+      "switch",
+      "knob"
+    ],
+    "main_object": [
+      "vent"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "vent",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "vent"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "d198ade8-d323-4887-925f-1b394725682e",
+    "description": "Select a microwave function",
+    "objects": [
+      "microwave"
+    ],
+    "affordances": [
+      "button",
+      "knob",
+      "remote control"
+    ],
+    "main_object": [
+      "microwave"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "microwave",
+      "relation": "on"
+    },
+    "on_object": [
+      "microwave"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "2a63449f-e54c-4613-922b-75b6d967e483",
+    "description": "Turn on the TV using the remote on the dining table",
+    "objects": [
+      "television",
+      "remote control",
+      "table"
+    ],
+    "affordances": [
+      "remote control",
+      "button",
+      "power button"
+    ],
+    "main_object": [
+      "television",
+      "remote control"
+    ],
+    "locator_object": [
+      "table"
+    ],
+    "relations": [
+      {
+        "subject": "remote control",
+        "relation": "on",
+        "objects": [
+          "table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "television",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "television"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "4768a52c-544e-4dcc-a599-75e6e77a3b0b",
+    "description": "Turn on the kitchen light",
+    "objects": [
+      "ceiling light",
+      "light switch"
+    ],
+    "affordances": [
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [
+      "ceiling light"
+    ],
+    "relations": [
+      {
+        "subject": "light switch",
+        "relation": "near",
+        "objects": [
+          "ceiling light"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "621dd99a-c5ec-4990-a4ef-40bfbc3dae7d",
+    "description": "Turn on the tap in the sink",
+    "objects": [
+      "sink"
+    ],
+    "affordances": [
+      "tap"
+    ],
+    "main_object": [
+      "sink"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "sink",
+      "relation": "on"
+    },
+    "on_object": [
+      "sink"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "3e50f19d-d1e5-4cfd-845e-48022a4f0202",
+    "description": "Unplug the stereo system on the shelf",
+    "objects": [
+      "stereo system",
+      "shelf"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "stereo system"
+    ],
+    "locator_object": [
+      "shelf"
+    ],
+    "relations": [
+      {
+        "subject": "stereo system",
+        "relation": "on",
+        "objects": [
+          "shelf"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "stereo system",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "stereo system"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467115",
+    "desc_id": "5ebfe643-bcff-4a9d-8549-2ee20be9adc9",
+    "description": "Unplug the table lamp on the side table next to the couch",
+    "objects": [
+      "table lamp"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "table lamp"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "table lamp",
+      "relation": "on"
+    },
+    "on_object": [
+      "table lamp"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  }
+]

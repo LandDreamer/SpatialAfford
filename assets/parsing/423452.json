@@ -1,0 +1,372 @@
+[
+  {
+    "scene_id": "423452",
+    "desc_id": "78fb6192-02b3-4ca2-a4e7-44cf5842d529",
+    "description": "Adjust the intensity of the floor lamp light next to the dining table",
+    "objects": [
+      "floor lamp",
+      "dining table"
+    ],
+    "affordances": [
+      "switch",
+      "knob",
+      "button"
+    ],
+    "main_object": [
+      "floor lamp"
+    ],
+    "locator_object": [
+      "dining table"
+    ],
+    "relations": [
+      {
+        "subject": "floor lamp",
+        "relation": "next_to",
+        "objects": [
+          "dining table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "floor lamp",
+      "relation": "on"
+    },
+    "on_object": [
+      "floor lamp"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423452",
+    "desc_id": "10829eca-5d14-4850-b088-78d9d8e59f55",
+    "description": "Close the door located between the armchair and the small table",
+    "objects": [
+      "door",
+      "armchair",
+      "table"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "armchair",
+      "table"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "between",
+        "objects": [
+          "armchair",
+          "table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423452",
+    "desc_id": "3d6028fe-a7c3-41d8-b583-aada17860b51",
+    "description": "Close the door next to the red armchair",
+    "objects": [
+      "door",
+      "armchair"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "armchair"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "next_to",
+        "objects": [
+          "armchair"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423452",
+    "desc_id": "a50356e1-8f5e-46af-bafc-e152f37967ea",
+    "description": "Close the door that leads to the bedroom",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423452",
+    "desc_id": "0f6468cf-faad-4c02-83e3-d59e8cc1f2d0",
+    "description": "Open the bottom drawer of the wooden cabinet with the lamp on top",
+    "objects": [
+      "cabinet",
+      "lamp"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "lamp"
+    ],
+    "relations": [
+      {
+        "subject": "lamp",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423452",
+    "desc_id": "fad84426-d107-4112-91d9-17857c358ee1",
+    "description": "Open the right window above the couch",
+    "objects": [
+      "window"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423452",
+    "desc_id": "21f5a0f2-ba5a-4dd0-beca-8f088dbcff3a",
+    "description": "Open the top drawer of the wooden cabinet with the lamp on top",
+    "objects": [
+      "cabinet",
+      "lamp"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "lamp"
+    ],
+    "relations": [
+      {
+        "subject": "lamp",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423452",
+    "desc_id": "4ee068e6-4e1a-4dbe-a0cf-231b00e34fb2",
+    "description": "Plug the device in the socket next to the dining table",
+    "objects": [
+      "power outlet",
+      "dining table"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [
+      "dining table"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "next_to",
+        "objects": [
+          "dining table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "on"
+    },
+    "on_object": [
+      "power outlet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423452",
+    "desc_id": "9b3a2dbf-3c95-47df-8ec7-4092d58a96f3",
+    "description": "Turn on the TV using one of the remotes in front of the TV",
+    "objects": [
+      "tv"
+    ],
+    "affordances": [
+      "remote control",
+      "button",
+      "power button"
+    ],
+    "main_object": [
+      "tv"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "tv",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "tv"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423452",
+    "desc_id": "1776c216-9131-4dc1-abb1-2f88f99b139e",
+    "description": "Turn on the ceiling light",
+    "objects": [
+      "light switch"
+    ],
+    "affordances": [
+      "switch"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "423452",
+    "desc_id": "24ced3e5-4f59-4bf1-90df-08b0bb0714b9",
+    "description": "Unplug the floor lamp next to the dining table",
+    "objects": [
+      "floor lamp",
+      "dining table"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "floor lamp"
+    ],
+    "locator_object": [
+      "dining table"
+    ],
+    "relations": [
+      {
+        "subject": "floor lamp",
+        "relation": "next_to",
+        "objects": [
+          "dining table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "floor lamp",
+      "relation": "on"
+    },
+    "on_object": [
+      "floor lamp"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  }
+]

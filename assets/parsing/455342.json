@@ -1,0 +1,464 @@
+[
+  {
+    "scene_id": "455342",
+    "desc_id": "59c59401-bdf5-4f70-9505-8b25b83478b1",
+    "description": "Control the volume on the mini music system under the TV stand",
+    "objects": [
+      "TV stand",
+      "audio equipment"
+    ],
+    "affordances": [
+      "knob",
+      "button",
+      "remote control"
+    ],
+    "main_object": [
+      "audio equipment"
+    ],
+    "locator_object": [
+      "TV stand"
+    ],
+    "relations": [
+      {
+        "subject": "audio equipment",
+        "relation": "under",
+        "objects": [
+          "TV stand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "audio equipment",
+      "relation": "on"
+    },
+    "on_object": [
+      "audio equipment"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "0d26ae76-85c5-44bb-b128-115f50f3d999",
+    "description": "Lock the terrace door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "lock",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "94cdad0f-59a1-4905-85ba-7e4821983780",
+    "description": "Open the glass door that leads to the terrace",
+    "objects": [
+      "glass door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch",
+      "knob"
+    ],
+    "main_object": [
+      "glass door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "glass door",
+      "relation": "on"
+    },
+    "on_object": [
+      "glass door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "da920519-80b2-4ece-af2c-ef0520abba70",
+    "description": "Open the left drawer of the wooden TV stand",
+    "objects": [
+      "TV stand"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "TV stand"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "TV stand",
+      "relation": "on"
+    },
+    "on_object": [
+      "TV stand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "2cf006f1-27b3-4e23-9058-f263a7f44637",
+    "description": "Open the middle drawer of the wooden TV stand",
+    "objects": [
+      "TV stand"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "TV stand"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "TV stand",
+      "relation": "on"
+    },
+    "on_object": [
+      "TV stand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "f591c7bc-89e9-4b65-b6a9-c77a5d9afc24",
+    "description": "Open the right drawer of the wooden TV stand",
+    "objects": [
+      "TV stand"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "TV stand"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "TV stand",
+      "relation": "on"
+    },
+    "on_object": [
+      "TV stand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "3c391526-edb1-40d3-815f-281c3fd38d95",
+    "description": "Open the top left window",
+    "objects": [
+      "window"
+    ],
+    "affordances": [
+      "handle",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "b91e7c76-5d45-4846-a3b7-52b9d7aac5aa",
+    "description": "Open the top right window",
+    "objects": [
+      "window"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch",
+      "lever"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "d7a0c1c7-0b98-4475-aa3c-ca7ca2d38dc9",
+    "description": "Play a game using the joystick on the TV stand",
+    "objects": [
+      "game controller",
+      "TV stand"
+    ],
+    "affordances": [
+      "joystick"
+    ],
+    "main_object": [
+      "game controller"
+    ],
+    "locator_object": [
+      "TV stand"
+    ],
+    "relations": [
+      {
+        "subject": "game controller",
+        "relation": "on",
+        "objects": [
+          "TV stand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "game controller",
+      "relation": "on"
+    },
+    "on_object": [
+      "game controller"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "b98f04ed-3f10-42a8-a2ba-c4bcf1442cfb",
+    "description": "Plug the device in the left socket behind the armchair",
+    "objects": [
+      "armchair",
+      "power outlet",
+      "electronic device"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "electronic device"
+    ],
+    "locator_object": [
+      "armchair",
+      "power outlet"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "behind",
+        "objects": [
+          "armchair"
+        ]
+      },
+      {
+        "subject": "electronic device",
+        "relation": "on",
+        "objects": [
+          "power outlet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "electronic device",
+      "relation": "on"
+    },
+    "on_object": [
+      "electronic device"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "b4534b87-b478-454a-9be9-07d09570ee1b",
+    "description": "Plug the device in the right socket behind the armchair",
+    "objects": [
+      "armchair",
+      "power outlet",
+      "electronic device"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "electronic device"
+    ],
+    "locator_object": [
+      "power outlet",
+      "armchair"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "behind",
+        "objects": [
+          "armchair"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "electronic device",
+      "relation": "on"
+    },
+    "on_object": [
+      "electronic device"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "03ce1755-339d-48d5-a1b2-f7a68e0cf60a",
+    "description": "Set the temperature using the thermostat above the couch",
+    "objects": [
+      "thermostat"
+    ],
+    "affordances": [
+      "button",
+      "knob",
+      "switch"
+    ],
+    "main_object": [
+      "thermostat"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "thermostat",
+      "relation": "on"
+    },
+    "on_object": [
+      "thermostat"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "5ac9f10b-3660-4816-96db-77324a10ef20",
+    "description": "Turn on the TV using the remote on the coffee table",
+    "objects": [
+      "TV",
+      "remote control",
+      "coffee table"
+    ],
+    "affordances": [
+      "remote control",
+      "button",
+      "power button"
+    ],
+    "main_object": [
+      "remote control"
+    ],
+    "locator_object": [
+      "coffee table"
+    ],
+    "relations": [
+      {
+        "subject": "remote control",
+        "relation": "on",
+        "objects": [
+          "coffee table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "remote control",
+      "relation": "on"
+    },
+    "on_object": [
+      "remote control"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "724d7a0c-19ba-43c3-bcfe-1903f867bf14",
+    "description": "Turn on the ceiling light",
+    "objects": [
+      "ceiling light",
+      "light switch"
+    ],
+    "affordances": [
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "455342",
+    "desc_id": "0798e456-4c59-4645-b293-b2c7b671b67d",
+    "description": "Unplug the table lamp to the right of the couch",
+    "objects": [
+      "table lamp"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "table lamp"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "table lamp",
+      "relation": "on"
+    },
+    "on_object": [
+      "table lamp"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  }
+]

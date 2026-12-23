@@ -1,0 +1,7 @@
+# Optional original scene VLM vocabulary; unspecified settings inherit default.yaml.
+extends: default.yaml
+run_dir: runs/scene_vocabulary
+presegment:
+  vocabulary_mode: scene_vlm
+  max_prompts: 100
+scene_object_vocab_dir: assets/scene_object_vocab

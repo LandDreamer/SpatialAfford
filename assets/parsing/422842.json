@@ -1,0 +1,1064 @@
+[
+  {
+    "scene_id": "422842",
+    "desc_id": "28af664b-ce46-46b9-bfc2-30ca11afe869",
+    "description": "Close the door that leads to the stairway",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle",
+      "latch",
+      "lever"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "8e0dad90-05e3-4434-a8aa-98ec80214bd6",
+    "description": "Control the light intensity using the dimmer on the wall",
+    "objects": [
+      "light switch",
+      "wall"
+    ],
+    "affordances": [
+      "dimmer switch",
+      "knob",
+      "switch"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [
+      "wall"
+    ],
+    "relations": [
+      {
+        "subject": "light switch",
+        "relation": "on",
+        "objects": [
+          "wall"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [
+      "light switch"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "d7f5d984-f045-4b11-88bf-817e85a29007",
+    "description": "Open the bottom drawer of the nightstand to the left of the bed",
+    "objects": [
+      "nightstand",
+      "bed"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [
+      "nightstand",
+      "bed"
+    ],
+    "relations": [
+      {
+        "subject": "nightstand",
+        "relation": "left_of",
+        "objects": [
+          "bed"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "45228d3a-984a-4646-a40d-17252da02c74",
+    "description": "Open the bottom drawer of the nightstand with the books on top",
+    "objects": [
+      "nightstand",
+      "book"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [
+      "nightstand",
+      "book"
+    ],
+    "relations": [
+      {
+        "subject": "book",
+        "relation": "on_top_of",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "a3b6fdc0-e2b2-4f13-9a9b-9ee472f34c87",
+    "description": "Open the bottom left drawer of the dressing table",
+    "objects": [
+      "dressing table"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "dressing table"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "dressing table",
+      "relation": "on"
+    },
+    "on_object": [
+      "dressing table"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "f9e960fa-f284-4e50-a269-90f9b3d4cbf3",
+    "description": "Open the bottom right drawer of the dressing table",
+    "objects": [
+      "dressing table"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "dressing table"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "dressing table",
+      "relation": "on"
+    },
+    "on_object": [
+      "dressing table"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "da35d971-9a0b-4d93-bd89-33800cbd6370",
+    "description": "Open the cabinet door to the right of the nightstand",
+    "objects": [
+      "cabinet",
+      "nightstand"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "nightstand"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "right_of",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "8480581d-42fe-4897-b8ba-cce019f0dff2",
+    "description": "Open the door located to the left of the closet",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "5f473852-c353-4995-ac3d-9b01cffb0575",
+    "description": "Open the left door of the closet located to the left of the mirror",
+    "objects": [
+      "closet",
+      "mirror"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "closet"
+    ],
+    "locator_object": [
+      "mirror"
+    ],
+    "relations": [
+      {
+        "subject": "closet",
+        "relation": "left_of",
+        "objects": [
+          "mirror"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "closet",
+      "relation": "on"
+    },
+    "on_object": [
+      "closet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "c3fa1a3d-a990-443c-8140-cbd73031befd",
+    "description": "Open the left door of the closet located to the right of the mirror",
+    "objects": [
+      "closet",
+      "mirror"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "closet"
+    ],
+    "locator_object": [
+      "mirror"
+    ],
+    "relations": [
+      {
+        "subject": "closet",
+        "relation": "right_of",
+        "objects": [
+          "mirror"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "closet",
+      "relation": "on"
+    },
+    "on_object": [
+      "closet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "36b1ac56-dcd8-492b-8bd4-767f3bff0672",
+    "description": "Open the left door of the closet next to the radiator",
+    "objects": [
+      "closet",
+      "radiator"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "closet"
+    ],
+    "locator_object": [
+      "radiator"
+    ],
+    "relations": [
+      {
+        "subject": "closet",
+        "relation": "next_to",
+        "objects": [
+          "radiator"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "closet",
+      "relation": "on"
+    },
+    "on_object": [
+      "closet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "4112a6d8-20de-4c72-83cf-1d58e0be32f3",
+    "description": "Open the left door of the wall cabinet located above the bed and near the door",
+    "objects": [
+      "cabinet",
+      "bed"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "bed",
+      "door"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "above",
+        "objects": [
+          "bed"
+        ]
+      },
+      {
+        "subject": "cabinet",
+        "relation": "near",
+        "objects": [
+          "door"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "5e1d5350-0824-465e-8a3f-08d96dd3ef25",
+    "description": "Open the left door of the wall cabinet located above the glass cabinet decorated with pictures",
+    "objects": [
+      "cabinet",
+      "wall",
+      "glass",
+      "picture"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "picture"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "on",
+        "objects": [
+          "wall"
+        ]
+      },
+      {
+        "subject": "cabinet",
+        "relation": "above",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "picture",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "ae2ef847-95f6-410a-b6b7-d9b5980c5bc3",
+    "description": "Open the left door of the white closet between the doors",
+    "objects": [
+      "closet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "closet"
+    ],
+    "locator_object": [
+      "closet"
+    ],
+    "relations": [
+      {
+        "subject": "closet",
+        "relation": "near",
+        "objects": [
+          "closet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "closet",
+      "relation": "on"
+    },
+    "on_object": [
+      "closet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "cf2bfe33-af11-4c68-bd3a-abb9bdffe176",
+    "description": "Open the middle left drawer of the dressing table",
+    "objects": [
+      "dressing table"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "dressing table"
+    ],
+    "locator_object": [
+      "dressing table"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "dressing table",
+      "relation": "on"
+    },
+    "on_object": [
+      "dressing table"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "4f6d1470-9749-42c7-97fb-ef392f75a7bd",
+    "description": "Open the right door of the closet located next to the curtains",
+    "objects": [
+      "closet",
+      "curtain"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "closet"
+    ],
+    "locator_object": [
+      "curtain"
+    ],
+    "relations": [
+      {
+        "subject": "closet",
+        "relation": "next_to",
+        "objects": [
+          "curtain"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "closet",
+      "relation": "on"
+    },
+    "on_object": [
+      "closet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "830a03a0-1b42-48f8-8094-4811f743f29e",
+    "description": "Open the right door of the closet located to the left of the mirror",
+    "objects": [
+      "closet",
+      "mirror"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "closet"
+    ],
+    "locator_object": [
+      "mirror"
+    ],
+    "relations": [
+      {
+        "subject": "closet",
+        "relation": "left_of",
+        "objects": [
+          "mirror"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "closet",
+      "relation": "on"
+    },
+    "on_object": [
+      "closet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "882cd1ac-be01-435e-b81c-9321b361f7ca",
+    "description": "Open the right door of the closet located to the right of the mirror",
+    "objects": [
+      "closet",
+      "mirror"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "closet"
+    ],
+    "locator_object": [
+      "mirror"
+    ],
+    "relations": [
+      {
+        "subject": "closet",
+        "relation": "right_of",
+        "objects": [
+          "mirror"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "closet",
+      "relation": "on"
+    },
+    "on_object": [
+      "closet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "09409a8f-88de-424b-9106-cb5a8bd55e07",
+    "description": "Open the right door of the closet next to the radiator",
+    "objects": [
+      "closet",
+      "radiator"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "closet"
+    ],
+    "locator_object": [
+      "radiator"
+    ],
+    "relations": [
+      {
+        "subject": "closet",
+        "relation": "next_to",
+        "objects": [
+          "radiator"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "closet",
+      "relation": "on"
+    },
+    "on_object": [
+      "closet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "a66e915b-c619-403a-a3bf-3d900a343720",
+    "description": "Open the right door of the wall cabinet located above the bed and near the door",
+    "objects": [
+      "cabinet",
+      "bed"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "bed"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "above",
+        "objects": [
+          "bed"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "e6201b2d-ceca-4b01-9015-f911f825898c",
+    "description": "Open the right door of the wall cabinet located above the glass cabinet decorated with pictures",
+    "objects": [
+      "wall",
+      "cabinet",
+      "glass",
+      "picture"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "wall",
+      "cabinet",
+      "glass",
+      "picture"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "on",
+        "objects": [
+          "wall"
+        ]
+      },
+      {
+        "subject": "picture",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "a5e1f137-45d6-4c85-be4c-4bb82f22b5cc",
+    "description": "Open the right door of the white closet between the doors",
+    "objects": [
+      "closet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch",
+      "lever"
+    ],
+    "main_object": [
+      "closet"
+    ],
+    "locator_object": [
+      "closet"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "closet",
+      "relation": "on"
+    },
+    "on_object": [
+      "closet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "c29120db-bb18-4749-8f99-f0a179e402c6",
+    "description": "Open the right middle drawer of the dressing table",
+    "objects": [
+      "dressing table"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "dressing table"
+    ],
+    "locator_object": [
+      "dressing table"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "dressing table",
+      "relation": "on"
+    },
+    "on_object": [
+      "dressing table"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "167174e2-0054-4ed4-9bee-d0204e554006",
+    "description": "Open the top drawer of the nightstand to the left of the bed",
+    "objects": [
+      "nightstand",
+      "bed"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [
+      "nightstand",
+      "bed"
+    ],
+    "relations": [
+      {
+        "subject": "nightstand",
+        "relation": "left_of",
+        "objects": [
+          "bed"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "f11ad045-9b73-409f-8516-8c1af26a97f0",
+    "description": "Open the top drawer of the nightstand with the books on top",
+    "objects": [
+      "nightstand",
+      "book"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [
+      "nightstand",
+      "book"
+    ],
+    "relations": [
+      {
+        "subject": "book",
+        "relation": "on_top_of",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "7d66ed4b-6029-4c17-91fc-74df29b6b373",
+    "description": "Open the top left drawer of the dressing table",
+    "objects": [
+      "dressing table"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "dressing table"
+    ],
+    "locator_object": [
+      "dressing table"
+    ],
+    "relations": [
+      {
+        "subject": "dressing table",
+        "relation": "on",
+        "objects": [
+          "dressing table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "dressing table",
+      "relation": "on"
+    },
+    "on_object": [
+      "dressing table"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "78fe7d26-ecfe-4d16-9c8d-9fbdcc723b78",
+    "description": "Open the top left drawer of the white cabinet in front of the radiator",
+    "objects": [
+      "cabinet",
+      "radiator"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "radiator"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "in_front_of",
+        "objects": [
+          "radiator"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "def5de81-d58f-4004-bcc1-5cc62a9f6ca6",
+    "description": "Open the top right drawer of the dressing table",
+    "objects": [
+      "dressing table"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "table"
+    ],
+    "locator_object": [
+      "dressing table"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "dressing table",
+      "relation": "on"
+    },
+    "on_object": [
+      "dressing table"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "422842",
+    "desc_id": "77dcd360-da9c-423b-a1e1-00f887d8ca09",
+    "description": "Open the top right drawer of the white cabinet in front of the radiator",
+    "objects": [
+      "cabinet",
+      "radiator"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "radiator"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "in_front_of",
+        "objects": [
+          "radiator"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  }
+]

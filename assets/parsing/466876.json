@@ -1,0 +1,202 @@
+[
+  {
+    "scene_id": "466876",
+    "desc_id": "f77152fc-dca8-4704-aea2-fa2507c5ed7b",
+    "description": "Adjust the intensity of the plug-in air freshener",
+    "objects": [
+      "power outlet"
+    ],
+    "affordances": [
+      "knob",
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "power outlet"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466876",
+    "desc_id": "f1769f8c-8ef8-4a18-9822-79697fc1cd39",
+    "description": "Close the bathroom door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466876",
+    "desc_id": "b86f7f7b-cf23-4012-a9a4-ae6725768d7e",
+    "description": "Flush the toilet",
+    "objects": [
+      "toilet"
+    ],
+    "affordances": [
+      "flush handle",
+      "lever",
+      "button"
+    ],
+    "main_object": [
+      "toilet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "toilet",
+      "relation": "on"
+    },
+    "on_object": [
+      "toilet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466876",
+    "desc_id": "501db47c-044d-4061-b828-92cacdff40c3",
+    "description": "Open the left door of the sink cabinet",
+    "objects": [
+      "sink",
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "sink",
+      "cabinet"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "near",
+        "objects": [
+          "sink"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466876",
+    "desc_id": "710c9753-87c6-428e-b858-f3b58a022445",
+    "description": "Open the right door of the sink cabinet",
+    "objects": [
+      "sink",
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "sink",
+      "cabinet"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "near",
+        "objects": [
+          "sink"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "466876",
+    "desc_id": "0239b344-5582-44d9-99c8-093d707d7e37",
+    "description": "Turn on the faucet in the sink",
+    "objects": [
+      "faucet",
+      "sink"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "lever"
+    ],
+    "main_object": [
+      "faucet"
+    ],
+    "locator_object": [
+      "sink"
+    ],
+    "relations": [
+      {
+        "subject": "faucet",
+        "relation": "on",
+        "objects": [
+          "sink"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "faucet",
+      "relation": "on"
+    },
+    "on_object": [
+      "faucet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  }
+]

@@ -1,0 +1,397 @@
+[
+  {
+    "scene_id": "438102",
+    "desc_id": "df499dfc-5309-4c5f-9760-9ab1d01c72cc",
+    "description": "Close the bedroom door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438102",
+    "desc_id": "43e0f3a2-d1c5-4f2c-b0a7-2b4d33b5ea9b",
+    "description": "Open the bottom cabinet drawer with the globe on top",
+    "objects": [
+      "cabinet",
+      "drawer",
+      "globe"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "drawer"
+    ],
+    "locator_object": [
+      "cabinet",
+      "globe"
+    ],
+    "relations": [
+      {
+        "subject": "globe",
+        "relation": "on_top_of",
+        "objects": [
+          "drawer"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438102",
+    "desc_id": "a65c425a-f7af-438b-95e3-249c220c4de7",
+    "description": "Open the bottom drawer of the nightstand in front of the window",
+    "objects": [
+      "nightstand",
+      "window"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [
+      "nightstand",
+      "window"
+    ],
+    "relations": [
+      {
+        "subject": "nightstand",
+        "relation": "in_front_of",
+        "objects": [
+          "window"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438102",
+    "desc_id": "a73433ed-8288-420f-b941-8ca103ec066e",
+    "description": "Open the second cabinet drawer with the globe on top",
+    "objects": [
+      "cabinet",
+      "globe"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [
+      "cabinet",
+      "globe"
+    ],
+    "relations": [
+      {
+        "subject": "globe",
+        "relation": "on_top_of",
+        "objects": [
+          "drawer"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438102",
+    "desc_id": "c505333e-b829-4d8f-9096-7c9398063672",
+    "description": "Open the third cabinet drawer with the globe on top",
+    "objects": [
+      "cabinet",
+      "globe"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "nightstand"
+    ],
+    "locator_object": [
+      "cabinet",
+      "globe"
+    ],
+    "relations": [
+      {
+        "subject": "globe",
+        "relation": "on_top_of",
+        "objects": [
+          "nightstand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438102",
+    "desc_id": "e8b8ca52-e59c-47e1-b895-70ec7059b14f",
+    "description": "Open the top drawer of the nightstand in front of the window",
+    "objects": [
+      "nightstand",
+      "window"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "drawer"
+    ],
+    "locator_object": [
+      "nightstand",
+      "window"
+    ],
+    "relations": [
+      {
+        "subject": "nightstand",
+        "relation": "in_front_of",
+        "objects": [
+          "window"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "nightstand",
+      "relation": "on"
+    },
+    "on_object": [
+      "nightstand"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438102",
+    "desc_id": "34848c06-c3a2-4439-ac4a-a0f079d32c23",
+    "description": "Open the top left cabinet drawer with the globe on top",
+    "objects": [
+      "cabinet",
+      "globe"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "globe"
+    ],
+    "relations": [
+      {
+        "subject": "globe",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438102",
+    "desc_id": "cd9901ab-17c3-4fe8-aff5-d75b5b873266",
+    "description": "Open the top right cabinet drawer with the globe on top",
+    "objects": [
+      "cabinet",
+      "globe"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "globe"
+    ],
+    "relations": [
+      {
+        "subject": "globe",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      },
+      {
+        "subject": "cabinet",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438102",
+    "desc_id": "584d0818-538b-4afe-9185-b663d8ac6704",
+    "description": "Open the under bed storage drawer",
+    "objects": [
+      "bed",
+      "drawer"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "drawer"
+    ],
+    "locator_object": [
+      "bed"
+    ],
+    "relations": [
+      {
+        "subject": "drawer",
+        "relation": "under",
+        "objects": [
+          "bed"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438102",
+    "desc_id": "60755ffb-e8f8-492d-a522-a7b47eac3a56",
+    "description": "Open the window behind the miniature flags",
+    "objects": [
+      "window"
+    ],
+    "affordances": [
+      "handle",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "438102",
+    "desc_id": "782c8baa-43ef-4610-9aff-310c8cd2be83",
+    "description": "Turn on the ceiling light",
+    "objects": [
+      "ceiling light"
+    ],
+    "affordances": [
+      "switch",
+      "button",
+      "remote control"
+    ],
+    "main_object": [
+      "ceiling light"
+    ],
+    "locator_object": [
+      "ceiling light"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "ceiling light",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "ceiling light"
+    ],
+    "used_global_vocab": false
+  }
+]

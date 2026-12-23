@@ -1,0 +1,393 @@
+[
+  {
+    "scene_id": "435357",
+    "desc_id": "7235969e-fcff-4145-93f4-4bbd52ca104e",
+    "description": "Adjust the intensity of the heater next to the blue couch",
+    "objects": [
+      "sofa",
+      "radiator"
+    ],
+    "affordances": [
+      "knob",
+      "switch",
+      "lever"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [
+      "sofa"
+    ],
+    "relations": [
+      {
+        "subject": "radiator",
+        "relation": "next_to",
+        "objects": [
+          "sofa"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435357",
+    "desc_id": "ae4a0b1c-acdc-413a-a929-47cc7fd5bb0c",
+    "description": "Close the door next to the blue couch",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435357",
+    "desc_id": "bbbf1572-e8a4-4310-ba1b-c37c272dfcfe",
+    "description": "Open the left drawer of the TV stand",
+    "objects": [
+      "drawer",
+      "TV stand"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "drawer"
+    ],
+    "locator_object": [
+      "TV stand"
+    ],
+    "relations": [
+      {
+        "subject": "drawer",
+        "relation": "on",
+        "objects": [
+          "TV stand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435357",
+    "desc_id": "24aba0bb-073c-48a2-bd5c-55e14b87438c",
+    "description": "Open the middle drawer of the TV stand",
+    "objects": [
+      "TV stand",
+      "drawer"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "drawer"
+    ],
+    "locator_object": [
+      "TV stand"
+    ],
+    "relations": [
+      {
+        "subject": "drawer",
+        "relation": "on",
+        "objects": [
+          "TV stand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435357",
+    "desc_id": "e567605d-a180-4704-9b07-cec1873718c8",
+    "description": "Open the right drawer of the TV stand",
+    "objects": [
+      "TV stand",
+      "drawer"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "drawer"
+    ],
+    "locator_object": [
+      "TV stand"
+    ],
+    "relations": [
+      {
+        "subject": "drawer",
+        "relation": "on",
+        "objects": [
+          "TV stand"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "drawer",
+      "relation": "on"
+    },
+    "on_object": [
+      "drawer"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435357",
+    "desc_id": "69de1094-5b6a-4cbe-9f7b-7cbd03e25a9b",
+    "description": "Turn on the TV using the remote on the glass coffee table",
+    "objects": [
+      "television",
+      "remote control",
+      "coffee table"
+    ],
+    "affordances": [
+      "remote control",
+      "button",
+      "power button"
+    ],
+    "main_object": [
+      "remote control"
+    ],
+    "locator_object": [
+      "television",
+      "coffee table"
+    ],
+    "relations": [
+      {
+        "subject": "remote control",
+        "relation": "on",
+        "objects": [
+          "coffee table"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "remote control",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "remote control"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435357",
+    "desc_id": "3de35405-1f8c-4a4d-8043-25f323404bb3",
+    "description": "Turn on the ceiling light",
+    "objects": [
+      "ceiling light",
+      "light switch"
+    ],
+    "affordances": [
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435357",
+    "desc_id": "b91e1f59-9c5e-4cc9-80af-aca726eefe8a",
+    "description": "Turn on the cylindrical white lamp in front of the window",
+    "objects": [
+      "lamp",
+      "window"
+    ],
+    "affordances": [
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "lamp"
+    ],
+    "locator_object": [
+      "window"
+    ],
+    "relations": [
+      {
+        "subject": "lamp",
+        "relation": "in_front_of",
+        "objects": [
+          "window"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "lamp",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "lamp"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435357",
+    "desc_id": "bbd764f1-bb38-42f6-9ef4-e8f87d68d61c",
+    "description": "Turn on the heater next to the blue couch",
+    "objects": [
+      "radiator",
+      "sofa"
+    ],
+    "affordances": [
+      "knob",
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [
+      "sofa"
+    ],
+    "relations": [
+      {
+        "subject": "radiator",
+        "relation": "next_to",
+        "objects": [
+          "sofa"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435357",
+    "desc_id": "5d416c6f-7266-4d74-9a22-c647eb994a22",
+    "description": "Turn on the lamp on the side table next to the Christmas tree",
+    "objects": [
+      "lamp",
+      "side table",
+      "Christmas tree"
+    ],
+    "affordances": [
+      "switch",
+      "button",
+      "plug"
+    ],
+    "main_object": [
+      "lamp"
+    ],
+    "locator_object": [
+      "side table",
+      "Christmas tree"
+    ],
+    "relations": [
+      {
+        "subject": "lamp",
+        "relation": "on",
+        "objects": [
+          "side table"
+        ]
+      },
+      {
+        "subject": "side table",
+        "relation": "next_to",
+        "objects": [
+          "Christmas tree"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "lamp",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "lamp"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435357",
+    "desc_id": "8582201f-5f68-4710-96b0-08a6cb67779b",
+    "description": "Unplug the space heater under the window",
+    "objects": [
+      "window"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "window"
+    ],
+    "used_global_vocab": false
+  }
+]

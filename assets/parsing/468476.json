@@ -1,0 +1,470 @@
+[
+  {
+    "scene_id": "468476",
+    "desc_id": "427d5f23-75a2-46cd-bde7-b5bb541b73f7",
+    "description": "Close the door next to the white couch",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch",
+      "lever"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468476",
+    "desc_id": "c5737810-a686-4e0f-861f-e8dd2ce96775",
+    "description": "Control the temperature using the thermostatic radiator valve next to the couch",
+    "objects": [
+      "radiator"
+    ],
+    "affordances": [
+      "thermostatic radiator valve",
+      "valve"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468476",
+    "desc_id": "11b11fcf-3179-4fde-b601-9999992b5b5e",
+    "description": "Open the door of the wood stove",
+    "objects": [
+      "door",
+      "wood stove"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "wood stove"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "on",
+        "objects": [
+          "wood stove"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468476",
+    "desc_id": "90bbb7bd-fca3-4f7d-9ca8-8bf2abcc1bbc",
+    "description": "Open the left cabinet door under the TV",
+    "objects": [
+      "cabinet",
+      "TV"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "TV"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "under",
+        "objects": [
+          "TV"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468476",
+    "desc_id": "e4fbe3d6-7c64-4516-8d08-967690035814",
+    "description": "Open the left door of the cabinet located to the right of the mirror",
+    "objects": [
+      "cabinet",
+      "mirror"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "mirror"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "right_of",
+        "objects": [
+          "mirror"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468476",
+    "desc_id": "0fa790f7-659e-479d-b679-de2b3a7be3ee",
+    "description": "Open the left window behind the blue armchair",
+    "objects": [
+      "window",
+      "armchair"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "armchair"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "behind",
+        "objects": [
+          "armchair"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468476",
+    "desc_id": "728de1bf-4642-4f57-bb11-e10ad4bdf97a",
+    "description": "Open the middle window behind the blue armchair",
+    "objects": [
+      "window",
+      "armchair"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "armchair"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "behind",
+        "objects": [
+          "armchair"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468476",
+    "desc_id": "71f6bcb4-67d6-4743-bdd8-39ebeeb03698",
+    "description": "Open the right cabinet door under the TV",
+    "objects": [
+      "cabinet",
+      "TV"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "cabinet",
+      "TV"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "under",
+        "objects": [
+          "TV"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468476",
+    "desc_id": "05a09d02-1d95-4d6b-8117-73867f8e1095",
+    "description": "Open the right window behind the blue armchair",
+    "objects": [
+      "window",
+      "armchair"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "armchair"
+    ],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "behind",
+        "objects": [
+          "armchair"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468476",
+    "desc_id": "0910cdb0-237f-4a41-ba5e-bb68e9984e59",
+    "description": "Plug the device in one of the power strip outlets on the floor",
+    "objects": [
+      "power outlet"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "power outlet"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468476",
+    "desc_id": "edcb0a76-13f4-4943-843b-afbf327dd73b",
+    "description": "Turn on the TV using the remote on the white cabinet",
+    "objects": [
+      "TV",
+      "remote control",
+      "cabinet"
+    ],
+    "affordances": [
+      "remote control",
+      "button",
+      "power button"
+    ],
+    "main_object": [
+      "remote control"
+    ],
+    "locator_object": [
+      "TV",
+      "cabinet"
+    ],
+    "relations": [
+      {
+        "subject": "remote control",
+        "relation": "on",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "remote control",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "remote control"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468476",
+    "desc_id": "d0da399e-d8df-49d5-83db-64b2a8938987",
+    "description": "Turn on the ceiling light",
+    "objects": [
+      "ceiling light",
+      "light switch"
+    ],
+    "affordances": [
+      "switch",
+      "button"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "on"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468476",
+    "desc_id": "a8be6d90-731e-455e-89be-d6e90667a3b5",
+    "description": "Unplug the floor lamp next to the couch",
+    "objects": [
+      "floor lamp"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "floor lamp"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "floor lamp",
+      "relation": "on"
+    },
+    "on_object": [
+      "floor lamp"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "468476",
+    "desc_id": "5b916b6b-d173-488d-9654-0cef53a12930",
+    "description": "Unplug the power strip on the floor",
+    "objects": [
+      "power outlet"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "on"
+    },
+    "on_object": [
+      "power outlet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  }
+]

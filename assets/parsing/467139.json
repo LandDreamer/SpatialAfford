@@ -1,0 +1,194 @@
+[
+  {
+    "scene_id": "467139",
+    "desc_id": "eeb550dc-972c-4112-8341-d54a8d456814",
+    "description": "Control the temperature using the bathroom radiator dial",
+    "objects": [
+      "radiator"
+    ],
+    "affordances": [
+      "dial"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467139",
+    "desc_id": "7fd69cfa-cba4-462b-9a7c-e87a42c6c603",
+    "description": "Flush the toilet",
+    "objects": [
+      "toilet"
+    ],
+    "affordances": [
+      "button",
+      "lever"
+    ],
+    "main_object": [
+      "toilet"
+    ],
+    "locator_object": [
+      "toilet"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "toilet",
+      "relation": "on"
+    },
+    "on_object": [
+      "toilet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467139",
+    "desc_id": "53c3ad97-cdbf-4e72-bf59-fce1af05b92c",
+    "description": "Open the left door of the sink cabinet",
+    "objects": [
+      "sink",
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "sink",
+      "cabinet"
+    ],
+    "relations": [
+      {
+        "subject": "sink",
+        "relation": "on_top_of",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467139",
+    "desc_id": "90693ddd-91cc-47f9-a6c7-b7972399aabe",
+    "description": "Open the right door of the sink cabinet",
+    "objects": [
+      "sink",
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "knob",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "sink",
+      "cabinet"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "near",
+        "objects": [
+          "sink"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467139",
+    "desc_id": "fa42fbe9-5f0e-46c4-8c03-bd5e8113bba7",
+    "description": "Open the window above the bathtub",
+    "objects": [
+      "bathtub"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [],
+    "relations": [
+      {
+        "subject": "window",
+        "relation": "above",
+        "objects": [
+          "bathtub"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "467139",
+    "desc_id": "d85c705f-5c82-4abe-9c4f-64e637cfc05a",
+    "description": "Turn on the bathroom light",
+    "objects": [
+      "light switch"
+    ],
+    "affordances": [
+      "switch"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  }
+]

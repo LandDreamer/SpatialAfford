@@ -1,0 +1,347 @@
+[
+  {
+    "scene_id": "435324",
+    "desc_id": "fde29153-ba1e-498b-b260-a19cc46d8403",
+    "description": "Adjust the room's temperature using the radiator dial next to the bed",
+    "objects": [
+      "radiator",
+      "bed"
+    ],
+    "affordances": [
+      "dial"
+    ],
+    "main_object": [
+      "radiator"
+    ],
+    "locator_object": [
+      "bed"
+    ],
+    "relations": [
+      {
+        "subject": "radiator",
+        "relation": "next_to",
+        "objects": [
+          "bed"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "radiator",
+      "relation": "on"
+    },
+    "on_object": [
+      "radiator"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435324",
+    "desc_id": "df6ae11d-45b1-4f4f-af34-f15233ea7b92",
+    "description": "Close the bedroom door",
+    "objects": [
+      "door"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435324",
+    "desc_id": "6e973a7a-9ae4-469e-9766-299a8c106291",
+    "description": "Open the bottom closet drawer between the door and the cabinet",
+    "objects": [
+      "door",
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [
+      "door",
+      "cabinet"
+    ],
+    "relations": [
+      {
+        "subject": "cabinet",
+        "relation": "next_to",
+        "objects": [
+          "door"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "cabinet"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435324",
+    "desc_id": "7f4d658e-0d42-4a8e-a56e-dc4c9449baa3",
+    "description": "Open the bottom drawer of the wooden cabinet in the corner",
+    "objects": [
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435324",
+    "desc_id": "bc4fb328-741e-48f4-8774-b1c1b7858935",
+    "description": "Open the closet door between the cabinet and the door",
+    "objects": [
+      "wardrobe",
+      "door",
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "door"
+    ],
+    "locator_object": [
+      "cabinet",
+      "door"
+    ],
+    "relations": [
+      {
+        "subject": "door",
+        "relation": "between",
+        "objects": [
+          "cabinet",
+          "door"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "door",
+      "relation": "on"
+    },
+    "on_object": [
+      "door"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435324",
+    "desc_id": "8e3a0295-4638-4412-abe3-cd99d30c888e",
+    "description": "Open the second drawer of the wooden cabinet in the corner",
+    "objects": [
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435324",
+    "desc_id": "822f3aca-6c47-49a9-9d76-fba19c2ac2af",
+    "description": "Open the top drawer of the wooden cabinet in the corner",
+    "objects": [
+      "cabinet"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "knob",
+      "latch"
+    ],
+    "main_object": [
+      "cabinet"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "cabinet",
+      "relation": "on"
+    },
+    "on_object": [
+      "cabinet"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435324",
+    "desc_id": "f189c472-8449-467e-8435-8ed292ce8c0c",
+    "description": "Open the top left window part between the two beds",
+    "objects": [
+      "window",
+      "bed"
+    ],
+    "affordances": [
+      "handle",
+      "latch",
+      "pull handle"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "bed"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435324",
+    "desc_id": "c435f10b-87f3-46b0-9caa-178d67780736",
+    "description": "Open the top right window part between the two beds",
+    "objects": [
+      "window",
+      "bed"
+    ],
+    "affordances": [
+      "handle",
+      "pull handle",
+      "latch"
+    ],
+    "main_object": [
+      "window"
+    ],
+    "locator_object": [
+      "bed"
+    ],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "window",
+      "relation": "on"
+    },
+    "on_object": [
+      "window"
+    ],
+    "near_object": [],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435324",
+    "desc_id": "c97555b1-f59f-4abe-b13b-ea755c305c8c",
+    "description": "Plug the device in the socket next to the cabinet",
+    "objects": [
+      "power outlet",
+      "cabinet"
+    ],
+    "affordances": [
+      "plug"
+    ],
+    "main_object": [
+      "power outlet"
+    ],
+    "locator_object": [
+      "cabinet"
+    ],
+    "relations": [
+      {
+        "subject": "power outlet",
+        "relation": "next_to",
+        "objects": [
+          "cabinet"
+        ]
+      }
+    ],
+    "aff_main_relation": {
+      "main_object": "power outlet",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "power outlet"
+    ],
+    "used_global_vocab": false
+  },
+  {
+    "scene_id": "435324",
+    "desc_id": "c4b6a7f5-af65-45d9-aca1-dd42a0b214d0",
+    "description": "Turn on the ceiling light",
+    "objects": [
+      "light switch"
+    ],
+    "affordances": [
+      "switch"
+    ],
+    "main_object": [
+      "light switch"
+    ],
+    "locator_object": [],
+    "relations": [],
+    "aff_main_relation": {
+      "main_object": "light switch",
+      "relation": "near"
+    },
+    "on_object": [],
+    "near_object": [
+      "light switch"
+    ],
+    "used_global_vocab": false
+  }
+]

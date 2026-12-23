@@ -20,7 +20,8 @@ from segment_anything.utils.amg import coco_encode_rle, mask_to_rle_pytorch
 _CODE = Path(__file__).resolve().parents[3]
 
 from spatialafford.data.scenefun3d.data_parser import DataParser
-from spatialafford.models.legacy_interfaces import Doubao1_5ThinkingVisionPro_2
+from spatialafford.io import PROJECTION_DIR
+from spatialafford.models.legacy_interfaces import LegacyVLM
 
 _VLM_WORKERS = 6
 
@@ -458,7 +459,7 @@ def main():
     p = DataParser(a.data_root)
     desc_text_map = _build_desc_text_map(best_dir)
 
-    vlm = Doubao1_5ThinkingVisionPro_2(thinking_type=str(a.thinking))
+    vlm = LegacyVLM(thinking_type=str(a.thinking))
     sam = SAM(str(a.sam_ckpt))
 
     verbose = not bool(a.quiet)
@@ -544,7 +545,7 @@ def main():
                 rank_i, img_path, info = origin_imgs[int(i)]
                 stats["frames_processed"] += 1
                 frame_key = f"rank_{int(rank_i):02d}_vid_{info['video_id']}_t_{info['t']}"
-                frame_dir = out_root / str(visit_id) / desc_dir.name / "origin_vlm_sam2_proj" / frame_key
+                frame_dir = out_root / str(visit_id) / desc_dir.name / PROJECTION_DIR / frame_key
                 frame_dir.mkdir(parents=True, exist_ok=True)
 
                 img_copy_path = frame_dir / "image.jpg"

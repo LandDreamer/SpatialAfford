@@ -19,6 +19,7 @@ _CODE = Path(
 ).resolve()
 
 from spatialafford.data.scenefun3d.data_parser import DataParser
+from spatialafford.io import PROJECTION_DIR
 import time
 
 _PACK_ROOT = Path(__file__).resolve().parents[2]
@@ -239,10 +240,10 @@ def main():
     ap.add_argument(
         "--pick_dir",
         default=".",
-        help="Output dir of select_topk_frames_clip_or_polar_batch.py (method=clip). Empty visit_ids/desc_id = all.",
+        help="Directory of selected frames. Leave visit_ids and desc_id empty to process all queries.",
     )
     ap.add_argument("--out_dir", default="")
-    ap.add_argument("--proj_dirname", default="origin_qwen_sam2_proj")
+    ap.add_argument("--proj_dirname", default=PROJECTION_DIR)
     ap.add_argument("--visit_ids", default="")
     ap.add_argument("--max_scenes", type=int, default=0, help="Only process first N scenes. 0 = no limit")
     ap.add_argument("--desc_id", default="")

@@ -20,7 +20,6 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m pip install -e . --no-deps
 source scripts/activate-environment.sh
-python scripts/check_environment.py
 ```
 
 ### Data and checkpoints
@@ -82,7 +81,7 @@ Open `runs/val/RESULTS.md` to compare models and stages. AP50 and AP25 measure a
 To inspect a query, replace `<model>` with `qwen`, `molmo`, or `molmo2`. Paths below are relative to `runs/val/`.
 
 - `reports/<model>/metrics.json` contains stage metrics and per-query IoU. Look up `<scene_id>_<desc_id>` under `rpr.per_query_IoU`.
-- `runtime/<model>/outputs/<model>/rpr/<scene_id>_<desc_id>.txt` lists the relative mask path and confidence. The mask uses [run-length encoding](evaluation/eval/affordance_grounding/eval_utils/rle.py) in the original point order. Replace `rpr/` with `tcd/` or `hro/` to compare earlier predictions.
+- Under `runtime/<model>/outputs/<model>/`, `rpr/` contains final predictions, while `tcd/` and `hro/` contain intermediate predictions.
 
 ## Acknowledgements
 

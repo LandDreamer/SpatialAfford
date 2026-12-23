@@ -310,7 +310,7 @@ def parse_args():
     ap.add_argument(
         "--save_name",
         type=str,
-        default="sam_obj_seg_f5_score3_combine02_v016_track_pair_merge_scene_query_union_contain05_test",
+        default="query_union",
         help="Output directory name.",
     )
     ap.add_argument("--scene_ids", type=str, default="", help="Comma separated scene ids")

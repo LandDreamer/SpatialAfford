@@ -449,7 +449,7 @@ def parse_args():
         type=str,
         # default=".",
         default=".",
-        help="Output dir of extract_desc_obj_relations.py",
+        help="Directory of parsed query JSON files",
     )
     ap.add_argument(
         "--save_root",
@@ -460,7 +460,7 @@ def parse_args():
     ap.add_argument(
         "--save_name",
         type=str,
-        default="sam_obj_seg_f5_score3_combine02_v016_track_pair_merge_scene_query_union_test",
+        default="query_pairwise",
     )
     ap.add_argument("--scene_ids", type=str, default="", help="Comma separated scene ids")
     ap.add_argument("--desc_ids", type=str, default="", help="Comma separated desc ids")

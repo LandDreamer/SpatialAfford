@@ -1,6 +1,6 @@
 """Use the historical SAM2, lifting, aggregation and RPR with new VLM outputs."""
 
-from spatialafford.io import prediction_stages
+from spatialafford.io import PROJECTION_DIR, prediction_stages
 from spatialafford.randomness import seed_everything
 
 import argparse
@@ -261,7 +261,7 @@ def main():
             "--out_dir",
             str(out / "grounding"),
             "--proj_dirname",
-            "fresh",
+            PROJECTION_DIR,
             "--visit_ids",
             ",".join(scenes),
             "--topk",
@@ -289,7 +289,7 @@ def main():
             "--data_root",
             str(CACHE / "independent_inputs/data"),
             "--proj_dirname",
-            "fresh",
+            PROJECTION_DIR,
             "--visit_ids",
             ",".join(scenes),
             "--use_frames",

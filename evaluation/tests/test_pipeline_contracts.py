@@ -30,6 +30,35 @@ def function_from_source(path, name, namespace=None):
 
 
 class PipelineContracts(unittest.TestCase):
+    def test_projection_discovery_and_hro_cleanup(self):
+        from spatialafford.io import PROJECTION_DIR
+        from spatialafford.stages.hro_budget import cap_hro_frames
+
+        source = ROOT / "spatialafford/algorithms/grounding/aggregation_base.py"
+        ns = {"Path": Path, "re": re}
+        function_from_source(source, "_parse_rank_from_frame_key", ns)
+        discover = function_from_source(source, "_discover_proj_units", ns)
+        with tempfile.TemporaryDirectory() as directory:
+            scene = Path(directory) / "123"
+            query = scene / "a_handle"
+            frames, units = [], []
+            for rank in (1, 21, 22):
+                name = f"rank_{rank:02d}_vid_v_t_{rank}"
+                unit = query / PROJECTION_DIR / name
+                unit.mkdir(parents=True)
+                (unit / "projected_candidates.json").write_text("{}")
+                units.append(unit)
+                frames.append(dict(rank=rank, video_id="v", frame_id=str(rank),
+                                   saved_image=str(query / (name + ".jpg")),
+                                   is_appended_frame=rank > 20))
+            (scene / "summary.json").write_text(json.dumps({
+                "rows": [{"desc_id": "a", "rows": frames}]
+            }))
+            self.assertEqual(discover(query, PROJECTION_DIR, "topframes_origin"), units)
+            cap_hro_frames(directory, limit=1)
+            self.assertEqual(discover(query, PROJECTION_DIR, "topframes_origin"), units[:2])
+            self.assertTrue((query / "diagnostics/budget_extras" / units[2].name).is_dir())
+
     def test_prediction_layout_and_summary(self):
         from unittest.mock import patch
         from spatialafford.io import prediction_stages

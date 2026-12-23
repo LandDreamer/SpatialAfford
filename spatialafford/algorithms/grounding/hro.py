@@ -19,6 +19,7 @@ import tcd as td
 _CODE = Path(__file__).resolve().parents[3]
 
 from spatialafford.data.scenefun3d.data_parser import DataParser
+from spatialafford.io import PROJECTION_DIR
 from spatialafford.data.scenefun3d.dataset import SceneFunTrackDataset
 
 APPEND_PROCESSOR = "select_topk_frames_3dgroup_relation_qwen_aggregate_batch"
@@ -1006,7 +1007,6 @@ def _process_desc_row(scene_id: str, row: dict, scene_js: dict, tracks: list, fr
 
 def main():
     DEFAULT_SRC_PICK_DIR = "."
-    DEFAULT_PROJ_DIRNAME = "qwen3_8b_think_sam2_topframe_nofuncobj_topk_fixprompt"
     ap = argparse.ArgumentParser()
     ap.add_argument(
         "--src_pick_dir",
@@ -1018,7 +1018,7 @@ def main():
     ap.add_argument("--scene_json_root", type=str, default=str(base.DEFAULT_SCENE_JSON_ROOT))
     ap.add_argument("--desc_obj_rel_dir", type=str, default=str(base.DEFAULT_DESC_OBJ_REL_DIR))
     ap.add_argument("--data_root", type=str, default=str(td.DEFAULT_DATA_ROOT))
-    ap.add_argument("--proj_dirname", type=str, default=str(DEFAULT_PROJ_DIRNAME))
+    ap.add_argument("--proj_dirname", type=str, default=PROJECTION_DIR)
     ap.add_argument("--layout", type=str, default="auto", choices=["auto", "topframes_origin", "novel_view_topk"])
     ap.add_argument("--use_frames", type=int, default=0, help="0 means use all projected frame units")
     ap.add_argument("--aggregate_mode", type=str, default="group", choices=["dbscan", "group"])

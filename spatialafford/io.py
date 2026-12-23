@@ -4,6 +4,7 @@ from pathlib import Path
 import tempfile
 
 
+PROJECTION_DIR = "fresh"
 PREDICTION_STAGES = ("tcd", "hro", "rpr")
 LEGACY_STAGES = ("tcd_seed", "seed", "final")
 

@@ -9,7 +9,7 @@ import sys
 import time
 
 from spatialafford.config import REPO, STAGES, freeze_config, run_environment
-from spatialafford.io import LEGACY_STAGES, PREDICTION_STAGES, atomic_json, prediction_stages
+from spatialafford.io import LEGACY_STAGES, PREDICTION_STAGES, PROJECTION_DIR, atomic_json, prediction_stages
 from spatialafford.randomness import seed_everything
 
 DEFAULT_BATCH = {
@@ -315,7 +315,7 @@ class Pipeline:
                 "--scene_json_root",
                 self.root / "scene_index",
                 "--proj_dirname",
-                "fresh",
+                PROJECTION_DIR,
                 "--layout",
                 "topframes_origin",
                 "--use_frames",

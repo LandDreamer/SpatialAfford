@@ -5,6 +5,7 @@ import json
 import shutil
 from pathlib import Path
 
+from spatialafford.io import PROJECTION_DIR
 from .common import CFG, atomic, runtime
 
 
@@ -33,7 +34,7 @@ def cap_hro_frames(pick_dir, limit=30, cleanup_extras=True):
                     f"rank_{int(frame['rank']):02d}_"
                     f"vid_{frame['video_id']}_t_{frame['frame_id']}"
                 )
-                unit = query_dir / "fresh" / name
+                unit = query_dir / PROJECTION_DIR / name
                 if unit.exists():
                     shutil.move(unit, diagnostics / name)
             ranks = {int(frame["rank"]) for frame in kept}

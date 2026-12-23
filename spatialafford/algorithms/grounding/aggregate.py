@@ -9,6 +9,7 @@ _CODE = Path(".")
 sys.path.append(str(Path(__file__).resolve().parent))
 
 from spatialafford.data.scenefun3d.data_parser import DataParser
+from spatialafford.io import PROJECTION_DIR
 
 import aggregation_base as export_base
 
@@ -201,7 +202,7 @@ def main():
     ap.add_argument("--best_dir", default=default_best_dir)
     ap.add_argument("--data_root", default=default_data_root)
     ap.add_argument("--save_dir", default=default_save_dir)
-    ap.add_argument("--proj_dirname", default="origin_vlm_sam2_proj")
+    ap.add_argument("--proj_dirname", default=PROJECTION_DIR)
     ap.add_argument("--visit_ids", default="")
     ap.add_argument("--max_scenes", type=int, default=0)
     ap.add_argument("--desc_id", default="")

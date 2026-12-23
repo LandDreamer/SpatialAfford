@@ -20,7 +20,6 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m pip install -e . --no-deps
 source scripts/activate-environment.sh
-python scripts/check_environment.py
 ```
 
 ### 数据与权重
@@ -82,7 +81,7 @@ python -m spatialafford.cli --config runs/val/effective.yaml --stage evaluate
 查看单条指令时，将 `<model>` 替换为 `qwen`、`molmo` 或 `molmo2`。以下路径均相对于 `runs/val/`。
 
 - `reports/<model>/metrics.json` 保存各阶段的指标。在 `rpr.per_query_IoU` 下按 `<scene_id>_<desc_id>` 查找该指令的最终 IoU。
-- `runtime/<model>/outputs/<model>/rpr/<scene_id>_<desc_id>.txt` 记录掩码的相对路径和置信度。掩码按原始点云顺序使用[游程编码](evaluation/eval/affordance_grounding/eval_utils/rle.py)保存。将 `rpr/` 换成 `tcd/` 或 `hro/` 即可对比前两个阶段的预测。
+- 在 `runtime/<model>/outputs/<model>/` 下，`rpr/` 保存最终预测，`tcd/` 和 `hro/` 保存中间预测。
 
 ## 致谢
 

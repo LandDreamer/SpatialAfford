@@ -12,6 +12,7 @@ import tqdm
 _CODE = Path(".")
 
 from spatialafford.data.scenefun3d.data_parser import DataParser
+from spatialafford.io import PROJECTION_DIR
 
 
 def rle_encode(mask: np.ndarray):
@@ -586,21 +587,15 @@ def _keep_largest_dbscan_cluster(
 
 
 def main():
-    # default_best_dir = "."
-    # default_data_root = "."
-    # default_save_dir = "."
-    # default_proj_dirname = "qwen3_8b_think_sam2_topframe_nofuncobj_topk_fixprompt"
-
     default_best_dir = "."
-    default_data_root = "." 
+    default_data_root = "."
     default_save_dir = "."
-    default_proj_dirname = "qwen3_8b_think_sam2_topframe_nofuncobj_topk_fixprompt"
 
     ap = argparse.ArgumentParser()
     ap.add_argument("--best_dir", default=default_best_dir)
     ap.add_argument("--data_root", default=default_data_root)
     ap.add_argument("--save_dir", default=default_save_dir)
-    ap.add_argument("--proj_dirname", default=default_proj_dirname, help="Subfolder under each desc_dir that contains per-frame outputs")
+    ap.add_argument("--proj_dirname", default=PROJECTION_DIR, help="Subfolder under each desc_dir that contains per-frame outputs")
 
     ap.add_argument("--visit_ids", default="", help="Empty = all visits under best_dir")
     ap.add_argument("--max_scenes", type=int, default=0, help="Only process first N scenes. 0 = no limit")

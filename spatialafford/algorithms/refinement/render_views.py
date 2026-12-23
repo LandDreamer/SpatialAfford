@@ -933,7 +933,7 @@ def main():
     ap.add_argument(
         "--save_dir",
         default=".",
-        help="Match project_sam3_desc_novel_view_masks_to_scene_points.py output layout",
+        help="Output directory for projected masks",
     )
 
     ap.add_argument("--llm_pkl", default=default_llm_pkl)
@@ -945,8 +945,8 @@ def main():
 
     ap.add_argument("--scan_mode", default="raw", choices=["raw", "transformed", "auto"])
 
-    ap.add_argument("--out_name", default="render_novel_view_top1.jpg")
-    ap.add_argument("--proj_dirname", default="sam3_desc_aff")
+    ap.add_argument("--out_name", default="novel_view.jpg")
+    ap.add_argument("--proj_dirname", default="view_projections")
     ap.add_argument("--rk", type=int, default=1)
     ap.add_argument("--max_points", type=int, default=0)
     ap.add_argument("--max_side", type=int, default=0)
